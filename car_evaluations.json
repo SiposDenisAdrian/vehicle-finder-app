@@ -75,13 +75,13 @@
       "matches": false,
       "mileage": 0,
       "price": 22990,
-      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul nu este specificat.",
-      "reliability_reason": "Motorul 1.5 eTSI și cutia DSG sunt fiabile în general, dar sistemul mild-hybrid și electronica complexă pot necesita întreținere suplimentară.",
+      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul este necunoscut.",
+      "reliability_reason": "Motorul 1.5 TSI/eTSI și cutia DSG sunt în general fiabile, dar sistemele mild-hybrid pot prezenta erori electronice ocazionale.",
       "reliability_score": 75,
       "title": "VW Golf Prime 1.5 eTSI DSG ACT mild hyb",
       "year": 0
     },
-    "fingerprint": "a1bd527462dc5577947253557f6bfd31fce652d15dcf57d0fa70c1bfda8f8c9c"
+    "fingerprint": "fb3f68307d661a8e1d6425190b89c69136fde0f04dfbd149766b50a8060c5410"
   },
   "https://www.dasweltauto.ro/vehicle/1010100345": {
     "evaluation": {
@@ -89,13 +89,13 @@
       "matches": false,
       "mileage": 101714,
       "price": 18950,
-      "reason": "Kilometrajul depășește limita maximă de 90.000 km stabilită prin criterii.",
-      "reliability_reason": "Motorul 1.5 eTSI și cutia DSG sunt în general fiabile, însă tehnologia mild-hybrid adaugă o complexitate electronică suplimentară.",
+      "reason": "Kilometrajul de 101.714 km depășește limita maximă admisă de 90.000 km.",
+      "reliability_reason": "Combinația motorului 1.5 eTSI cu transmisia DSG este modernă și eficientă, dar sistemul mild-hybrid adaugă o complexitate electronică suplimentară.",
       "reliability_score": 75,
       "title": "VW Golf Style1.5 eTSI ACT DSG mild hyb",
       "year": 2022
     },
-    "fingerprint": "f17563fc60b523ce7c4b7213cd7c58c3460ac9aacb75ab1cefd966d899cef679"
+    "fingerprint": "811096537378e08219933b124a08d28b17b3526478ef5147ca14ecaab50e4393"
   },
   "https://www.dasweltauto.ro/vehicle/1010100346": {
     "evaluation": {
@@ -103,27 +103,27 @@
       "matches": true,
       "mileage": 44238,
       "price": 17350,
-      "reason": "Mașina respectă modelul, motorizarea, tipul de transmisie, plafonul de preț și criteriul de kilometraj.",
-      "reliability_reason": "Motorul 1.5 TSI din generația actuală este fiabil, iar cutia DSG cu 7 trepte umedă (DQ200 fiind mai problematică în versiunile vechi) este bine echilibrată pentru acest model.",
-      "reliability_score": 80,
+      "reason": "Mașina îndeplinește toate criteriile: este un VW Golf 8 cu motor 1.5 eTSI, transmisie DSG, sub 90.000 km și sub 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TSI/eTSI este fiabil, dar transmisia DSG cu 7 trepte necesită o mentenanță riguroasă pentru a evita problemele uzuale.",
+      "reliability_score": 75,
       "title": "VW Golf Life 1.5 eTSI ACT DSG mild hyb",
       "year": 2021
     },
-    "fingerprint": "bd1044b20b28ff0a1f8426172e314e5bf8b08ee5a9e2a4fba6ee3e73c89c88d7"
+    "fingerprint": "e673ae9eeb37e2a73212c4784d9e104bd2c4f024ed5ed3dc0e04c797fb1a2231"
   },
   "https://www.dasweltauto.ro/vehicle/1010100353": {
     "evaluation": {
-      "engine": "TDI",
+      "engine": "2.0 TDI",
       "matches": false,
       "mileage": 49164,
       "price": 24500,
-      "reason": "Anunțul conține motorizare diesel (TDI), iar prețul depășește limita maximă de 21.000 EUR.",
-      "reliability_reason": "Motorul 2.0 TDI este recunoscut pentru fiabilitate, însă sistemele complexe de control al emisiilor pot necesita întreținere costisitoare în timp.",
-      "reliability_score": 75,
-      "title": "VW T-Roc Style TDI DSG",
+      "reason": "Anunțul nu îndeplinește criteriile deoarece motorizarea este diesel, nu 1.5 TSI, iar prețul depășește limita de 21.000 EUR.",
+      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar cutia DSG necesită mentenanță riguroasă și poate avea probleme costisitoare pe termen lung.",
+      "reliability_score": 70,
+      "title": "VW T-Roc Style 2.0 TDI DSG",
       "year": 2024
     },
-    "fingerprint": "3991073a4d977f8e1be24b8840dfb1dfd521bac5b6db9f44a4226bedb9a4ae93"
+    "fingerprint": "8d3d395f9cf4f31d02de46c91b636cc29fa9884fb212a244dd99ea05af65700e"
   },
   "https://www.dasweltauto.ro/vehicle/1010100358": {
     "evaluation": {
@@ -131,13 +131,13 @@
       "matches": false,
       "mileage": 0,
       "price": 31500,
-      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul și anul nu sunt precizate clar în anunț.",
-      "reliability_reason": "Motorul 1.5 TSI și transmisia DSG sunt fiabile, însă sistemul mild-hybrid poate introduce complexitate suplimentară la mentenanță.",
+      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul și anul fabricației nu sunt specificate.",
+      "reliability_reason": "Motorul 1.5 TSI/eTSI combinat cu transmisia DSG este o configurație matură, dar pot exista probleme ocazionale la actuatoarele turbo sau mecatronicul cutiei.",
       "reliability_score": 75,
       "title": "VW Golf Sport 1.5 Hybrid",
       "year": 0
     },
-    "fingerprint": "6d62f87bc4b06adc89f06019a780f29dd9cec33efd8ec6571f70d02efaef3101"
+    "fingerprint": "314160cd9ebb39bca00e2d3ba7aa9fee5063f863a316f6dc51d36204f60cbfa8"
   },
   "https://www.dasweltauto.ro/vehicle/1010202615": {
     "evaluation": {
@@ -209,19 +209,34 @@
     },
     "fingerprint": "0290d55bbfbbf896ad48c48bbb3df304c8ecebcc04fb9d5661f93652bdfa24c6"
   },
+  "https://www.dasweltauto.ro/vehicle/1010202723": {
+    "detail_fingerprint": "297073b5ecff6c362a22b43c6eff5f01151a41a45525abf7d314f10a27044fa2",
+    "evaluation": {
+      "engine": "Diesel",
+      "matches": false,
+      "mileage": 145000,
+      "price": 13750,
+      "reason": "Anunțul respinge criteriile deoarece motorizarea este diesel și transmisia este manuală, depășind totodată limita de kilometraj acceptată.",
+      "reliability_reason": "Motorul 2.0 TDI este în general fiabil, dar numărul mare de kilometri parcurși într-un interval scurt de timp poate sugera o uzură prematură a componentelor auxiliare.",
+      "reliability_score": 70,
+      "title": "Audi A3 Sportback 30 TDI",
+      "year": 2023
+    },
+    "fingerprint": "6ee3553a233ce23923eb29e9a67e19e603b101e1f5a272369a193be9baeee2d4"
+  },
   "https://www.dasweltauto.ro/vehicle/1011206920": {
     "evaluation": {
       "engine": "1.0 TSI",
       "matches": false,
       "mileage": 40617,
       "price": 14450,
-      "reason": "Motorizarea 1.0 TSI nu este acceptată conform criteriilor stabilite.",
-      "reliability_reason": "Motorul 1.0 TSI este fiabil, dar este subdimensionat pentru caroseria de Golf față de variantele 1.5 TSI solicitate.",
+      "reason": "Motorizarea 1.0 TSI nu este acceptată pentru modelul VW Golf conform criteriilor specificate.",
+      "reliability_reason": "Motorul 1.0 TSI este fiabil, dar platforma MQB cu transmisie manuală (implicită aici) sau automată are costuri de întreținere moderate.",
       "reliability_score": 70,
       "title": "VW Golf Life 1.0 TSI",
       "year": 2022
     },
-    "fingerprint": "c9fd4923de6cb3bb0a6e73a222cba7802e1e5a24435dda137844c18b7b057bf8"
+    "fingerprint": "5eab773bd1de9990420612a62fc4cb96dce8ababc59e8c0c32113807f6573070"
   },
   "https://www.dasweltauto.ro/vehicle/1011206952": {
     "evaluation": {
@@ -229,13 +244,13 @@
       "matches": false,
       "mileage": 39183,
       "price": 17850,
-      "reason": "Anunțul nu îndeplinește criteriul de motorizare, fiind acceptate doar 1.4 sau 1.5 TSI/TFSI.",
-      "reliability_reason": "Motorul 1.0 eTSI este fiabil în utilizare urbană, dar cutia DSG necesită mentenanță riguroasă pentru a evita uzura prematură.",
-      "reliability_score": 70,
+      "reason": "Motorul 1.0 eTSI nu îndeplinește criteriul de motorizare pentru modelul VW Golf.",
+      "reliability_reason": "Motorul 1.0 TSI este fiabil, dar complexitatea sistemului mild-hybrid și cutia DSG necesită mentenanță riguroasă.",
+      "reliability_score": 75,
       "title": "VW Golf Life 1.0 eTSI DSG mild hyb",
       "year": 2021
     },
-    "fingerprint": "e9c83bd2d9c685f3392348ff78970589e9a393a9e5f0bb6842fc9cc278ff09dd"
+    "fingerprint": "b1de55420cfd368f88055b471d3962335f17be8f38cff96dcc348e097fb32517"
   },
   "https://www.dasweltauto.ro/vehicle/1012902910": {
     "evaluation": {
@@ -243,13 +258,13 @@
       "matches": false,
       "mileage": 209504,
       "price": 13890,
-      "reason": "Mașina depășește limita de 90.000 km și motorizarea 2.0 TSI nu a fost inclusă în criteriile de selecție.",
-      "reliability_reason": "Motorul 2.0 TSI din seria EA888 este robust, însă kilometrajul ridicat sugerează uzura componentelor majore și costuri de întreținere crescute.",
+      "reason": "Anunțul nu îndeplinește criteriul de kilometraj sub 90.000 km și motorizarea 2.0 TSI nu este specificată ca fiind acceptată în lista cerințelor.",
+      "reliability_reason": "Motorul 2.0 TSI din generația EA888 este robust, dar cutia DSG necesită mentenanță riguroasă și poate prezenta probleme de mecatronică la rulaje mari.",
       "reliability_score": 75,
       "title": "VW Golf GTI 2.0 TSI DSG6",
       "year": 2017
     },
-    "fingerprint": "e8280ff9a7209ec445268a7b88b088cd03800ce4d16ce7bcdb58d46d500de187"
+    "fingerprint": "3bc0beeea4a3d07bcafdf3e8959048358bc2889f34fa6fef991f72e81074192e"
   },
   "https://www.dasweltauto.ro/vehicle/1012902924": {
     "evaluation": {
@@ -257,13 +272,13 @@
       "matches": false,
       "mileage": 220960,
       "price": 14790,
-      "reason": "Anunțul respinge cerințele deoarece mașina are motorizare diesel, iar kilometrajul depășește limita de 90.000 km.",
-      "reliability_reason": "Motorul TDI este fiabil, însă transmisia DSG cu rulaj ridicat poate necesita mentenanță costisitoare.",
+      "reason": "Anunțul conține o motorizare diesel și depășește limita de 90.000 km impusă.",
+      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar complexitatea sistemelor de emisii și rulajul foarte mare cresc riscul de costuri ridicate de întreținere.",
       "reliability_score": 60,
       "title": "VW Golf Alltrack TDI 4MOTION DSG",
       "year": 2020
     },
-    "fingerprint": "6f917a1d55a7dd8b77d860359c19250dbebe884ee4c42a8465901af1df82f5ea"
+    "fingerprint": "2f74e6a8bb0ecb7dab4c2aced91cf59696a7262a43dc051d37b6170708ed8f1c"
   },
   "https://www.dasweltauto.ro/vehicle/1012902939": {
     "evaluation": {
@@ -271,27 +286,27 @@
       "matches": false,
       "mileage": 16990,
       "price": 41790,
-      "reason": "Prețul depășește limita de 21.000 EUR, iar motorizarea GTI nu face parte din categoria motoarelor TSI/TFSI vizate de cerințe.",
-      "reliability_reason": "Motorul 2.0 TSI este fiabil, însă transmisia DSG necesită mentenanță riguroasă pentru a evita problemele de uzură prematură.",
+      "reason": "Anunțul depășește bugetul maxim de 21.000 EUR și motorizarea GTI nu este conformă cu specificațiile solicitate.",
+      "reliability_reason": "Motorul 2.0 TSI și cutia DSG sunt fiabile, dar performanțele înalte necesită un regim de întreținere foarte riguros.",
       "reliability_score": 75,
       "title": "VW Noul Golf GTI TD",
       "year": 2026
     },
-    "fingerprint": "a89b209cd939b3fb6761cc37c4aac0020d10eee63d2a6a59bdac852a4df93aa3"
+    "fingerprint": "94bf39ecabb0a0c1b934a61307bbbea75d51a0ae3a1d1a560cd0e68d775d9a59"
   },
   "https://www.dasweltauto.ro/vehicle/1013306548": {
     "evaluation": {
-      "engine": "1.4 TSI Plug-in Hybrid",
+      "engine": "1.4 TSI Hybrid",
       "matches": false,
       "mileage": 50202,
       "price": 19675,
-      "reason": "Modelul GTE este hibrid plug-in, nu se încadrează în specificațiile motorizărilor pe benzină TSI/TFSI solicitate.",
-      "reliability_reason": "Sistemul hibrid complex adaugă puncte de eșec potențiale față de motorizările strict pe benzină, deși cutia DSG este bine documentată.",
-      "reliability_score": 75,
+      "reason": "Anunțul se referă la modelul GTE care este un hibrid plug-in, acesta nefiind inclus în lista de motorizări acceptate de 1.4/1.5 TSI simple.",
+      "reliability_reason": "Sistemele hibride adaugă un nivel de complexitate suplimentar față de propulsoarele termice convenționale, crescând riscul de probleme electrice.",
+      "reliability_score": 70,
       "title": "VW Golf GTE",
       "year": 2022
     },
-    "fingerprint": "451dbef09ca5a7a2b7413769d5ec9cba09a3a9696fbe3435a0a719446b0a9c60"
+    "fingerprint": "f2a798095e86c359aa3a99f29dfe437e3f8c41c3d2065eb5cd36da0637ab9cd0"
   },
   "https://www.dasweltauto.ro/vehicle/1013306577": {
     "evaluation": {
@@ -299,13 +314,13 @@
       "matches": false,
       "mileage": 191846,
       "price": 13770,
-      "reason": "Anunțul prezintă un motor diesel, o cutie de viteze neprecizată pentru motorizarea T-Roc admisă și un rulaj ce depășește limita de 90.000 km.",
-      "reliability_reason": "Motorizările diesel TDI din generația 2018 sunt fiabile, dar rulajul ridicat crește riscul de uzură a componentelor auxiliare și a transmisiei DSG.",
-      "reliability_score": 60,
+      "reason": "Mașina utilizează un motor diesel (TDI), în timp ce cerința este exclusiv pentru motorizarea 1.5 TSI pe benzină, iar kilometrajul depășește limita de 90.000 km.",
+      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar complexitatea sistemului 4MOTION și rulajul foarte mare cresc riscul de costuri ridicate de întreținere.",
+      "reliability_score": 65,
       "title": "VW T-Roc Sport TDI 4MOTION DSG",
       "year": 2018
     },
-    "fingerprint": "9642a4287db8dcd1de890ada29c9aee448b62dfbde9c58cb72aa8fa10d4b097a"
+    "fingerprint": "6ccedbfbb78c626927fd7142006ba29a21361bdc36c38a5216babd076f958ce9"
   },
   "https://www.dasweltauto.ro/vehicle/1013306614": {
     "evaluation": {
@@ -313,13 +328,13 @@
       "matches": false,
       "mileage": 185998,
       "price": 9317,
-      "reason": "Anunțul conține motorizare diesel (TDI), care este respinsă explicit, și depășește limita de 90.000 km.",
-      "reliability_reason": "Motorul TDI este fiabil, dar are un rulaj foarte mare care implică costuri ridicate de întreținere și riscuri pentru cutia DSG.",
+      "reason": "Anunțul prezintă un motor diesel, nu respectă limita de kilometraj și nu oferă informații clare despre cutia de viteze.",
+      "reliability_reason": "Motorul 1.6 TDI este fiabil, însă rulajul foarte mare de aproape 186.000 km crește riscul problemelor la sistemul de injecție și la cutia DSG.",
       "reliability_score": 60,
       "title": "VW Golf Variant Trendline TDI",
       "year": 2018
     },
-    "fingerprint": "8d72870d353fb96a77372b6866707455fe4f05ebe9dc3c9d1ec8789ce7473e4b"
+    "fingerprint": "a1629b93c12a1d4714ad6e499c2b3e0acbde00e1a8ca09b00b595b2c4678673a"
   },
   "https://www.dasweltauto.ro/vehicle/1013306684": {
     "evaluation": {
@@ -327,13 +342,13 @@
       "matches": false,
       "mileage": 1405,
       "price": 36452,
-      "reason": "Prețul depășește limita maximă stabilită de 21.000 EUR.",
-      "reliability_reason": "Motorizările 1.5 TSI împreună cu cutiile DSG moderne sunt fiabile, însă sistemele hibride pot introduce complexitate electronică suplimentară.",
+      "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
+      "reliability_reason": "Motorizarea 1.5 TSI combinată cu sistemul hibrid și transmisia DSG este fiabilă, dar complexitatea sistemului PHEV poate ridica costuri de întreținere pe termen lung.",
       "reliability_score": 75,
-      "title": "VW Golf Style1.5 TSI DSG PHEV",
+      "title": "VW Golf Style 1.5 TSI DSG PHEV",
       "year": 2026
     },
-    "fingerprint": "0b0c15fb6d236172af638b9993b3abb22114020b2d5b736f8aa710a4969d046b"
+    "fingerprint": "81f1afe3bb74f99c48dba1ecd973dff7a3fbf53b9f1f5ff412e0652aefffc2c7"
   },
   "https://www.dasweltauto.ro/vehicle/1013306706": {
     "evaluation": {
@@ -341,13 +356,13 @@
       "matches": false,
       "mileage": 134992,
       "price": 16900,
-      "reason": "Anunțul conține motorizare diesel (TDI), care a fost exclusă, și depășește limita de 90.000 km.",
-      "reliability_reason": "Motorul diesel TDI este fiabil, dar cutia DSG necesită mentenanță riguroasă și poate prezenta probleme de mecatronică la rulaje mari.",
+      "reason": "Anunțul respinge criteriile deoarece motorizarea este diesel și kilometrajul depășește limita de 90.000 km.",
+      "reliability_reason": "Motorul diesel și cutia DSG sunt fiabile dacă sunt întreținute corect, dar complexitatea sistemelor de emisii poate genera costuri de mentenanță ridicate la rulaje mari.",
       "reliability_score": 60,
       "title": "VW Golf Variant Life TDI DSG",
       "year": 2023
     },
-    "fingerprint": "3eaca8c4456aa4b2fcd77ebdc3f0d21f4e69670b52118293700419f737ca4a1e"
+    "fingerprint": "06a3f971b2e2985b722439a565f5c58e7a037deffa6d15ccc08ca1bdf2da96d1"
   },
   "https://www.dasweltauto.ro/vehicle/1013306739": {
     "evaluation": {
@@ -355,13 +370,13 @@
       "matches": false,
       "mileage": 0,
       "price": 35771,
-      "reason": "Prețul depășește limita de 21.000 EUR, kilometrajul nu este specificat, iar motorizarea eTSI nu a fost inclusă în criteriile de acceptare pentru T-Roc.",
-      "reliability_reason": "Motorul 1.5 TSI este general fiabil, dar sistemul mild-hybrid și transmisia DSG necesită mentenanță riguroasă pentru a evita problemele pe termen lung.",
+      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul nu este specificat în anunț.",
+      "reliability_reason": "Motorul 1.5 TSI este fiabil, dar sistemul mild-hybrid eTSI și cutia DSG pot necesita mentenanță riguroasă pe termen lung.",
       "reliability_score": 75,
       "title": "VW T-Roc R-Line 1.5 eTSI DSG",
-      "year": 0
+      "year": 2026
     },
-    "fingerprint": "a6ecdc99db7a69b5e1aafb545aa247aae1ff609b11086d5e076fb807052af1c0"
+    "fingerprint": "939d15a4b8ec9bd2b841da1526dbdd1042e9653a5bd54a347987bd39abc3f51a"
   },
   "https://www.dasweltauto.ro/vehicle/1013306778": {
     "evaluation": {
@@ -369,70 +384,70 @@
       "matches": false,
       "mileage": 20685,
       "price": 35605,
-      "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
-      "reliability_reason": "Motorul 1.5 TSI/eTSI împreună cu cutia DSG sunt fiabile, însă tehnologia mild-hybrid adaugă complexitate sistemului electric.",
+      "reason": "Prețul depășește limita maximă stabilită de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TSI împreună cu transmisia DSG oferă un echilibru bun, însă complexitatea sistemului mild-hybrid (eTSI) este încă relativ nouă.",
       "reliability_score": 75,
       "title": "VW T-Roc Life 1.5 eTSI DSG",
-      "year": 2026
+      "year": 2024
     },
-    "fingerprint": "da53a61bc47e8e221af0c4b610fce2192800b0286fc279b38619258610348fde"
+    "fingerprint": "787ee7aaaff6408b27d40045619494fc49e6af5518a68bc75864cd55f057506f"
   },
   "https://www.dasweltauto.ro/vehicle/1013306790": {
-    "detail_fingerprint": "3385bb7c3c17b6e95a03c2350c6cdbe48a4291a5ca867fc5a3879e4ac1652d80",
     "evaluation": {
       "engine": "2.0 TDI",
       "matches": false,
       "mileage": 74945,
       "price": 19540,
-      "reason": "Anunțul respinge criteriile obligatorii deoarece mașina utilizează motorizare diesel și transmisie manuală, în loc de benzină și cutie automată.",
-      "reliability_reason": "Motorul 2.0 TDI din această generație este fiabil, dar scorul este moderat din cauza complexității sistemelor de tratare a gazelor eșapament la modelele diesel moderne.",
-      "reliability_score": 70,
+      "reason": "Anunțul prezintă un motor diesel, în timp ce cerințele acceptă exclusiv motorizări pe benzină.",
+      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar nu respectă criteriul de motorizare pe benzină impus.",
+      "reliability_score": 75,
       "title": "VW Golf Life 2.0 TDI",
       "year": 2024
     },
-    "fingerprint": "cc5198788e2142f47ef093747538af605115f44372decc8023f3239a1e4480e4"
+    "fingerprint": "ffe46aa23ccbf354d5e21a0ba05ad7d8152a51e5bf012da046e3db841cb61c88"
   },
   "https://www.dasweltauto.ro/vehicle/1013903284": {
     "evaluation": {
       "engine": "1.5 TSI PHEV",
       "matches": false,
       "mileage": 13648,
-      "price": 27710,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR.",
-      "reliability_reason": "Sistemele hibride plug-in sunt complexe, iar fiabilitatea pe termen lung a integrării electrice în acest model este încă în curs de confirmare.",
-      "reliability_score": 70,
+      "price": 26378,
+      "reason": "Prețul depășește limita maximă stabilită de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TSI combinat cu sistemul hibrid și cutia DSG este o configurație matură, dar complexitatea sistemului PHEV poate ridica costurile de întreținere.",
+      "reliability_score": 75,
       "title": "VW Golf Prime 1.5 TSI DSG PHEV",
       "year": 2026
     },
-    "fingerprint": "7aafe074f1f35f9a06e01df778564455e747c8e95d1c509ca96201e6b94632a1"
+    "fingerprint": "5f03a102109d3b1e089256e0b9c387755fd924035971b075edcf1ad0d485753e"
   },
   "https://www.dasweltauto.ro/vehicle/1013903296": {
     "evaluation": {
       "engine": "1.5 eTSI",
       "matches": false,
       "mileage": 5429,
-      "price": 27467,
+      "price": 26136,
       "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
-      "reliability_reason": "Motorul 1.5 TSI/eTSI împreună cu transmisia DSG este o combinație matură, dar cutia necesită mentenanță riguroasă pentru a evita problemele de mecatronică.",
+      "reliability_reason": "Motorul 1.5 TSI/eTSI este general fiabil, însă transmisia DSG necesită mentenanță riguroasă pentru a evita uzura prematură.",
       "reliability_score": 75,
       "title": "VW T-Roc Life 1.5 eTSI DSG",
       "year": 2026
     },
-    "fingerprint": "5e262ebb8be6419522ccdb67ffb14068e1a4858781bf0836624b997798ca2198"
+    "fingerprint": "ee4129641c78baf74893d6dcfaccdce9ad3937fe813974960e70af14ac5ca7b1"
   },
   "https://www.dasweltauto.ro/vehicle/1013903448": {
+    "detail_fingerprint": "fff1919a3c4d78f7321069bbed19b9ec3e1662744ecf0fea26b5884159c89fac",
     "evaluation": {
       "engine": "1.5 TSI",
       "matches": false,
       "mileage": 107944,
       "price": 19900,
-      "reason": "Kilometrajul depășește limita admisă de 90.000 km.",
-      "reliability_reason": "Motorul 1.5 TSI combinat cu transmisia DSG este o configurație matură, dar poate prezenta mici probleme de rafinament la pornire sau uzură prematură a ambreiajelor în regim urban.",
+      "reason": "Mașina depășește limita de kilometraj (107.944 km) și este dotată cu transmisie manuală, nu automată.",
+      "reliability_reason": "Motorul 1.5 TSI este o unitate fiabilă, însă cutia manuală cu care este echipată această mașină este mai puțin relevantă pentru criteriile solicitate.",
       "reliability_score": 75,
       "title": "VW Golf 1,5 TSI ACT Highline",
       "year": 2023
     },
-    "fingerprint": "f70d3c18a785187f6af12bfc9b5666759c2b2f97d34408445eff75f2b74522cc"
+    "fingerprint": "7d568336720fac7a44bcc43be92b1258a201ea760e6016a34b4dac5020763e7c"
   },
   "https://www.dasweltauto.ro/vehicle/1014600495": {
     "evaluation": {
@@ -440,13 +455,13 @@
       "matches": false,
       "mileage": 171863,
       "price": 15297,
-      "reason": "Anunțul conține un motor diesel (TDI), ceea ce contravine cerințelor, iar kilometrajul depășește limita admisă de 90.000 km.",
-      "reliability_reason": "Motorul diesel 2.0 TDI este fiabil, însă transmisia DSG necesită mentenanță riguroasă și kilometrajul ridicat crește riscul de uzură al componentelor costisitoare.",
+      "reason": "Anunțul conține un motor diesel (TDI) și depășește limita de 90.000 km.",
+      "reliability_reason": "Deși motorul TDI este fiabil la drumuri lungi, sistemele de control al emisiilor și cutia DSG pot deveni costisitoare la rulaje mari.",
       "reliability_score": 60,
       "title": "VW Golf Variant Life TDI DSG",
       "year": 2022
     },
-    "fingerprint": "4f8c9a2eb498391c7ebb5e969e2b5cd339c6d0d3ff0e99bf58220f934701571f"
+    "fingerprint": "b6ac08f33559f4631d73608dbf035b7ae94e914db4f2086a841739104053a548"
   },
   "https://www.dasweltauto.ro/vehicle/1016500002": {
     "evaluation": {
@@ -454,13 +469,13 @@
       "matches": false,
       "mileage": 166877,
       "price": 12500,
-      "reason": "Anunțul prezintă un motor diesel, iar kilometrajul depășește limita admisă de 90.000 km.",
-      "reliability_reason": "Motorul TDI este fiabil, dar complexitatea sistemelor de control al emisiilor și uzura ridicată la acest rulaj pot genera costuri mari de întreținere.",
+      "reason": "Anunțul respinge criteriile deoarece mașina are motorizare diesel, iar kilometrajul depășește limita de 90.000 km.",
+      "reliability_reason": "Motorul TDI este robust, dar sistemele de emisii și cutia DSG cu rulaj ridicat pot genera costuri mari de întreținere.",
       "reliability_score": 60,
       "title": "VW Golf Variant Highline TDI DSG",
       "year": 2020
     },
-    "fingerprint": "e434b768cfb64e76c901231095150671717793cafa2b9ce01052e86891638be7"
+    "fingerprint": "e1bddc81e0a26058798d3d89f8b1b29cbb26f00571a9df09e7f9a9601edf83bd"
   },
   "https://www.dasweltauto.ro/vehicle/1016500063": {
     "evaluation": {
@@ -468,27 +483,27 @@
       "matches": false,
       "mileage": 104167,
       "price": 15690,
-      "reason": "Kilometrajul de 104.167 km depășește limita maximă admisă de 90.000 km.",
-      "reliability_reason": "Motorul 1.5 eTSI cu cutie DSG este o combinație modernă și eficientă, însă sistemul mild-hybrid poate genera complexitate suplimentară pe termen lung.",
+      "reason": "Kilometrajul depășește limita maximă de 90.000 km impusă în criterii.",
+      "reliability_reason": "Motorizarea 1.5 eTSI și cutia DSG sunt fiabile, însă tehnologia mild-hybrid adaugă complexitate electronică sistemului.",
       "reliability_score": 75,
       "title": "VW Golf Var. Life mildHy.1.5 eTSI ACT DSG",
       "year": 2023
     },
-    "fingerprint": "961af359fb74cd9b40beb38e8ef5f344ca6211a9063c5bed56c3caec0c784d39"
+    "fingerprint": "aa91a6b169681dd7b743cf2aa34acf5817a565f3b19fa2baeb9e7a267b4093f6"
   },
   "https://www.dasweltauto.ro/vehicle/1016500072": {
     "evaluation": {
       "engine": "1.5 eTSI",
       "matches": false,
       "mileage": 3000,
-      "price": 26800,
+      "price": 26500,
       "reason": "Prețul depășește limita maximă stabilită de 21.000 EUR.",
-      "reliability_reason": "Motorul 1.5 TSI/eTSI cu transmisie DSG este considerat fiabil, deși sistemul mild-hybrid este o tehnologie relativ nouă.",
+      "reliability_reason": "Motorizarea 1.5 TSI/eTSI cu cutie DSG este o combinație modernă și fiabilă, deși tehnologia mild-hybrid adaugă un grad mic de complexitate electronică.",
       "reliability_score": 75,
       "title": "VW T-Roc Life 1.5 eTSI DSG",
       "year": 2026
     },
-    "fingerprint": "6c4dacbb61fa0632edec74375c6ee294c549a4db4f1eb5a8eabbb5036cd232cd"
+    "fingerprint": "fcec322c956c481763058753f9143d729210d87ad08e9f646682e3b592321f31"
   },
   "https://www.dasweltauto.ro/vehicle/1016500111": {
     "evaluation": {
@@ -496,27 +511,13 @@
       "matches": false,
       "mileage": 58278,
       "price": 14990,
-      "reason": "Motorizarea 1.0 TSI nu este acceptată conform criteriilor stabilite.",
-      "reliability_reason": "Motorul 1.0 TSI este fiabil, dar este un motor cu trei cilindri mai puțin rafinat decât 1.5 TSI.",
+      "reason": "Anunțul nu respectă criteriul de motorizare, fiind oferit un motor 1.0 TSI în loc de cele acceptate (1.4/1.5 TSI/TFSI).",
+      "reliability_reason": "Motorul 1.0 TSI este fiabil, dar are o complexitate ridicată și o putere limitată pentru caroseria de Golf.",
       "reliability_score": 75,
       "title": "VW Golf Life 1.0 TSI",
       "year": 2022
     },
-    "fingerprint": "dee4ad33b67d0fb1bd8dca62e7ff9b1660ad0b3904b3a0ec2f0fe44750f2f462"
-  },
-  "https://www.dasweltauto.ro/vehicle/1016602077": {
-    "evaluation": {
-      "engine": "2.0 TDI",
-      "matches": false,
-      "mileage": 69855,
-      "price": 19500,
-      "reason": "Anunțul nu respectă criteriul privind motorizarea, fiind un motor diesel în loc de 1.5 TSI.",
-      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar complexitatea sistemelor de emisii moderne și costurile de mentenanță DSG pot ridica probleme pe termen lung.",
-      "reliability_score": 65,
-      "title": "VW T-Roc Design 2.0 TDI DSG",
-      "year": 2022
-    },
-    "fingerprint": "3f7c7c0314d86990760b9d47522c83b43f15d4cf74d908e4061be1bbbfce537b"
+    "fingerprint": "315e1ad7a63949781224ae5af4fa26c02b5f1f932fdf8d0ea47e33e109941e15"
   },
   "https://www.dasweltauto.ro/vehicle/1017701730": {
     "evaluation": {
@@ -524,42 +525,27 @@
       "matches": false,
       "mileage": 149139,
       "price": 13900,
-      "reason": "Anunțul nu respectă cerința privind motorizarea benzină și are un rulaj care depășește limita maximă de 90.000 km.",
-      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar are complexitate ridicată și probleme ocazionale la sistemul de control al emisiilor.",
+      "reason": "Anunțul nu respectă criteriile pentru motorizare (diesel în loc de benzină) și depășește limita de kilometraj admisă.",
+      "reliability_reason": "Motorizările diesel 2.0 TDI sunt fiabile, dar cutiile DSG necesită mentenanță riguroasă și pot prezenta uzură la rulaje mari.",
       "reliability_score": 60,
       "title": "VW Golf Variant Life 2.0 TDI DSG",
       "year": 2021
     },
-    "fingerprint": "ef989ab5185000386f2e6078dbf312d327d427ce0d300c39258a2bef1b6be559"
+    "fingerprint": "ca6c2fc9c1f011a4ddb5cb92dd48e2315ef8cc3065eacebd2ef4cb0a2b7d337b"
   },
-  "https://www.dasweltauto.ro/vehicle/1017701739": {
+  "https://www.dasweltauto.ro/vehicle/1017701829": {
     "evaluation": {
-      "engine": "2.0 TDI",
+      "engine": "1.5 eTSI",
       "matches": false,
-      "mileage": 97361,
-      "price": 18500,
-      "reason": "Anunțul nu respectă cerința pentru motorizarea pe benzină și depășește limita de kilometraj acceptată.",
-      "reliability_reason": "Motorizarea TDI este fiabilă, dar cutia DSG necesită mentenanță riguroasă și poate prezenta probleme de mecatronică în timp.",
-      "reliability_score": 70,
-      "title": "VW T-Roc Design 2.0 TDI DSG",
-      "year": 2021
-    },
-    "fingerprint": "a114c2a1d0598c55e1f992ccc2cc6f1fff68b4fee9fb618486d5f7e923a80a75"
-  },
-  "https://www.dasweltauto.ro/vehicle/1017701835": {
-    "detail_fingerprint": "2a1e11c898729a42cc60fef4ece3843a1299f0eb33ef2fe1111a799311af3ed4",
-    "evaluation": {
-      "engine": "999 cm³",
-      "matches": false,
-      "mileage": 41020,
-      "price": 16650,
-      "reason": "Motorul de 1.0 litri (999 cm³) nu îndeplinește cerința obligatorie de motorizare pentru modelul Audi A3.",
-      "reliability_reason": "Motorul 1.0 TSI este fiabil pentru utilizare urbană, dar cutia DSG necesită mentenanță riguroasă pentru a evita uzura prematură.",
+      "mileage": 0,
+      "price": 28990,
+      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul nu este specificat.",
+      "reliability_reason": "Motorul 1.5 TSI este fiabil, dar sistemul mild-hybrid eTSI adaugă complexitate electronică suplimentară.",
       "reliability_score": 75,
-      "title": "Audi A3 Sportback 30 TFSI advanced",
-      "year": 2022
+      "title": "VW T-Roc Life 1.5 eTSI DSG",
+      "year": 0
     },
-    "fingerprint": "231b32f0ca7f06ce370aef6370dd252e277b565244ad34f4f109fe5183139151"
+    "fingerprint": "63122f94aa691a582197d011734facf436120e2aa1762366d9913a8df49540bf"
   },
   "https://www.dasweltauto.ro/vehicle/1018100174": {
     "evaluation": {
@@ -567,13 +553,13 @@
       "matches": false,
       "mileage": 246200,
       "price": 8500,
-      "reason": "Anunțul nu îndeplinește criteriile deoarece motorizarea este diesel și kilometrajul depășește limita admisă.",
-      "reliability_reason": "Motorul 1.6 TDI este fiabil, dar transmisia DSG cu ambreiaje uscate necesită întreținere atentă la rulaje mari.",
-      "reliability_score": 60,
+      "reason": "Anunțul respinge motorizarea diesel și depășește limita de kilometraj impusă.",
+      "reliability_reason": "Motorul 1.6 TDI și cutia DSG din acea perioadă necesită o mentenanță riguroasă pentru a evita problemele comune la injectoare sau mecatronic.",
+      "reliability_score": 50,
       "title": "VW Golf Comfortline 1.6 TDI DSG",
       "year": 2016
     },
-    "fingerprint": "f4381e83ee463d3cc8c009996ad5756a4aba8f69bd7bc5ec5b6e77b7cd7e3ac3"
+    "fingerprint": "1b58fa25072214f01ce4adbace5fb1d645cc89d117746324cf16353527595192"
   },
   "https://www.dasweltauto.ro/vehicle/1018100462": {
     "evaluation": {
@@ -581,13 +567,13 @@
       "matches": false,
       "mileage": 94404,
       "price": 18950,
-      "reason": "Anunțul conține un motor diesel TDI care este exclus explicit, iar kilometrajul depășește limita de 90.000 km.",
-      "reliability_reason": "Deși motoarele TDI sunt robuste, transmisiile DSG necesită întreținere riguroasă și pot prezenta probleme costisitoare pe termen lung.",
+      "reason": "Anunțul nu îndeplinește criteriile deoarece motorizarea este diesel în loc de benzină, iar kilometrajul depășește limita de 90.000 km.",
+      "reliability_reason": "Motorul diesel TDI este fiabil, dar cutia DSG poate necesita mentenanță costisitoare la rulaje mai mari.",
       "reliability_score": 60,
       "title": "VW Golf Life TDI DSG",
       "year": 2021
     },
-    "fingerprint": "b7f1f9d62b58b34b2782b001f57aae0f9723a52b25ae13e78f5792b74a0df9a6"
+    "fingerprint": "0f7983d9e03f247e9ef9b15aed99372f80412b33ed813b338480f0219dcf0828"
   },
   "https://www.dasweltauto.ro/vehicle/1018100473": {
     "evaluation": {
@@ -595,27 +581,13 @@
       "matches": false,
       "mileage": 0,
       "price": 31900,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR, iar kilometrajul nu este specificat în anunț.",
-      "reliability_reason": "Motorul 1.5 TSI/eTSI cu transmisie DSG este o combinație modernă și eficientă, însă sistemele electrice și electronice complexe pot prezenta ocazional probleme de fiabilitate.",
+      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul nu este specificat în anunț.",
+      "reliability_reason": "Motorizarea 1.5 TSI este fiabilă, însă sistemul mild-hybrid și cutia DSG necesită mentenanță riguroasă pentru a evita problemele electronice sau de mecatronică.",
       "reliability_score": 75,
       "title": "VW T-Roc Life 1.5 eTSI DSG",
       "year": 0
     },
-    "fingerprint": "cad28e1d2c5f78ff58f804eb0713cb288844394341af3bcb6f183b0b97605f8c"
-  },
-  "https://www.dasweltauto.ro/vehicle/1018400042": {
-    "evaluation": {
-      "engine": "1.5 eTSI",
-      "matches": false,
-      "mileage": 70559,
-      "price": 18000,
-      "reason": "Anunțul menționează TD, ceea ce poate indica o motorizare diesel sau o eroare de scriere, nefiind clară excluderea motorinei.",
-      "reliability_reason": "Motorul 1.5 eTSI cu cutie DSG este în general fiabil, dar tehnologia mild-hybrid poate aduce costuri suplimentare de întreținere.",
-      "reliability_score": 80,
-      "title": "VW Golf Life 1.5 eTSI ACT DSG",
-      "year": 2022
-    },
-    "fingerprint": "b7b0d8848810f58dd8e04d0a47df4340623cf3556bbc57796b05aa1804a31f00"
+    "fingerprint": "a22bbfc5290742c70e63c4145731485a0afd84eefaf2aa0212d34fbed19fb199"
   },
   "https://www.dasweltauto.ro/vehicle/1018400196": {
     "evaluation": {
@@ -623,13 +595,13 @@
       "matches": false,
       "mileage": 135195,
       "price": 19500,
-      "reason": "Anunțul nu respectă criteriile pentru motorizare (este diesel, nu benzină) și depășește limita de kilometri impusă.",
-      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar complexitatea sistemelor de emisii moderne poate genera costuri de întreținere suplimentare.",
+      "reason": "Mașina este echipată cu un motor diesel, care este exclus în mod explicit prin criteriile de căutare, iar kilometrajul depășește limita maximă de 90.000 km.",
+      "reliability_reason": "Motorul 2.0 TDI din generația EA288 este fiabil, însă transmisia DSG necesită mentenanță riguroasă pentru a evita problemele pe termen lung.",
       "reliability_score": 75,
       "title": "VW Golf Variant R-Line 2.0 TDI DSG",
       "year": 2022
     },
-    "fingerprint": "64811ae3ea0c55d9fcfb83ab1b9cbab8b72bdb2b73d076cf91f34403080c2987"
+    "fingerprint": "c9daa2d7361fddcf70c16fae3a008a16bc92723869dd1fa2add0d635d6b4509d"
   },
   "https://www.dasweltauto.ro/vehicle/1018500325": {
     "evaluation": {
@@ -637,13 +609,13 @@
       "matches": false,
       "mileage": 114502,
       "price": 17300,
-      "reason": "Mașina depășește limita de 90.000 km impusă prin criterii.",
-      "reliability_reason": "Motorizarea 1.5 eTSI cu transmisie DSG este fiabilă, însă sistemul mild-hybrid și electronica complexă pot ridica probleme de mentenanță pe termen lung.",
-      "reliability_score": 75,
+      "reason": "Kilometrajul depășește limita maximă admisă de 90.000 km.",
+      "reliability_reason": "Motorul 1.5 eTSI și cutia DSG sunt în general fiabile, dar sistemul mild-hybrid poate prezenta uneori mici probleme electronice.",
+      "reliability_score": 80,
       "title": "VW Golf Life 1.5 eTSI ACT DSG mild hyb",
       "year": 2023
     },
-    "fingerprint": "5ce5d82de7e37c46c3eded36887f860c87c4489dd3e9117aec6a78b1fea23500"
+    "fingerprint": "cdfffb814b490922748114753fe54a67273e6c12e12271bbd48ef656821874fe"
   },
   "https://www.dasweltauto.ro/vehicle/1018500326": {
     "evaluation": {
@@ -651,13 +623,13 @@
       "matches": false,
       "mileage": 132326,
       "price": 17750,
-      "reason": "Mașina depășește limita de 90.000 km impusă.",
-      "reliability_reason": "Motorul 1.5 eTSI este eficient, dar sistemul mild-hybrid și cutia DSG pot prezenta complexități tehnice pe termen lung.",
+      "reason": "Kilometrajul de 132.326 km depășește limita maximă admisă de 90.000 km.",
+      "reliability_reason": "Motorizarea 1.5 eTSI și cutia DSG sunt moderne și eficiente, însă tehnologia mild-hybrid adaugă un nivel suplimentar de complexitate electronică.",
       "reliability_score": 75,
       "title": "VW Golf Style1.5 eTSI ACT DSG mild hyb",
       "year": 2023
     },
-    "fingerprint": "618b86c10b6933de3d20a028e32a2495d43e60bf0d9fbfdf2b326da21fe36a7d"
+    "fingerprint": "17e8bd96500cc7022c4480268ba70af18f15febf89a1a58733345000e8d74b67"
   },
   "https://www.dasweltauto.ro/vehicle/1018500329": {
     "evaluation": {
@@ -665,13 +637,13 @@
       "matches": false,
       "mileage": 51917,
       "price": 15950,
-      "reason": "Modelul utilizat are motorizarea 1.0 TSI, care nu este acceptată pentru VW Golf.",
-      "reliability_reason": "Motorul 1.0 TSI este fiabil pentru utilizare urbană, dar este un motor în 3 cilindri cu putere limitată.",
-      "reliability_score": 70,
+      "reason": "Motorizarea 1.0 TSI nu este acceptată conform criteriilor, fiind permisă doar 1.4 sau 1.5 TSI/eTSI.",
+      "reliability_reason": "Motorul 1.0 TSI este fiabil, dar mai puțin robust și rafinat decât variantele 1.5 TSI pe termen lung.",
+      "reliability_score": 75,
       "title": "VW Golf Life 1.0 TSI",
       "year": 2022
     },
-    "fingerprint": "81937cfff37ab473cd9dde7f8c004e197eafa1fe86dfbcf0d0293eba7920251e"
+    "fingerprint": "c20c8fac5a54daecfea02a3a5f0a66fcbb09ead418012a61eb9065654bfea7d9"
   },
   "https://www.dasweltauto.ro/vehicle/1018500366": {
     "evaluation": {
@@ -679,13 +651,13 @@
       "matches": false,
       "mileage": 30304,
       "price": 26450,
-      "reason": "Prețul depășește limita de 21.000 EUR, iar motorizarea 2.0 TSI nu se află în lista motoarelor acceptate.",
-      "reliability_reason": "Motorul 2.0 TSI (EA888) este recunoscut ca fiind fiabil, însă cutia DSG cu ambreiaje umede necesită o mentenanță riguroasă pentru a evita uzura prematură.",
+      "reason": "Prețul depășește limita de 21.000 EUR, iar motorizarea 2.0 TSI nu a fost acceptată conform criteriilor.",
+      "reliability_reason": "Motorul 2.0 TSI și cutia DSG cu 7 trepte sunt fiabile, dar necesită întreținere riguroasă pentru a evita problemele specifice unităților de putere mai mari.",
       "reliability_score": 75,
       "title": "VW Golf GTI 2.0 TSI DSG7",
       "year": 2024
     },
-    "fingerprint": "5eefb4a3329df61fee28c82467de11bd2a230a328aa7b079154643d7407078d8"
+    "fingerprint": "d41a7a2dfc6a1b4cf25d52c2d0987d7c065d3b4767ae7cfd7998d58da4ecc691"
   },
   "https://www.dasweltauto.ro/vehicle/1018500388": {
     "evaluation": {
@@ -693,13 +665,13 @@
       "matches": false,
       "mileage": 90707,
       "price": 19900,
-      "reason": "Anunțul conține un motor diesel (TDI), iar kilometrajul depășește limita de 90.000 km.",
-      "reliability_reason": "Motorul diesel 2.0 TDI este fiabil, dar complexitatea sistemelor de control al emisiilor și a transmisiei automate pot genera costuri de întreținere ridicate pe termen lung.",
-      "reliability_score": 60,
-      "title": "Audi A3 Limuzina Advanced 35 TDI",
+      "reason": "Anunțul respinge motorizarea diesel și depășește limita de kilometraj acceptată.",
+      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar complexitatea sistemelor de emisii și posibilele probleme la cutia DSG în regim urban pot reduce fiabilitatea pe termen lung.",
+      "reliability_score": 65,
+      "title": "Audi A3 Limousine 35 TDI advanced ext.",
       "year": 2022
     },
-    "fingerprint": "52a2efd7350055e70e6b7dd4efba6e69071fc1fcb2cc4704bce8edb9745d6d18"
+    "fingerprint": "4e9757af58fc39563fc450587f77dd06f634861ab9cfa10251f7a4e5215ed1a2"
   },
   "https://www.dasweltauto.ro/vehicle/1018500411": {
     "evaluation": {
@@ -707,27 +679,13 @@
       "matches": false,
       "mileage": 27555,
       "price": 23900,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR, iar anul fabricației nu este menționat în anunț.",
-      "reliability_reason": "Combinația motor 1.5 TSI și cutie DSG este general fiabilă, dar versiunile mai noi pot avea probleme software minore la transmisie.",
+      "reason": "Prețul depășește pragul maxim admis de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TSI și cutia DSG sunt fiabile dacă sunt întreținute corect, dar pot prezenta probleme ocazionale la mecatronică.",
       "reliability_score": 75,
       "title": "VW T-Roc Friends TSI DSG",
-      "year": 0
+      "year": 2025
     },
-    "fingerprint": "388d6761da4ecdc6992ba32d06b3218fd530b92f213a5bb4c056d61aef5fdc60"
-  },
-  "https://www.dasweltauto.ro/vehicle/1019004883": {
-    "evaluation": {
-      "engine": "TDI (Diesel)",
-      "matches": false,
-      "mileage": 1400,
-      "price": 36010,
-      "reason": "Anunțul prezintă un motor diesel (TDI) și un preț care depășește limita maximă de 21.000 EUR.",
-      "reliability_reason": "Motorizările diesel moderne sunt complexe și implică costuri de întreținere ridicate pentru sistemele de reducere a emisiilor.",
-      "reliability_score": 60,
-      "title": "Audi A3 Allstreet 35 TDI",
-      "year": 2026
-    },
-    "fingerprint": "da8729525bfe178f51183dd21daf29c89267a2b7ac04388823764bd7774db566"
+    "fingerprint": "5013aad445df02dc7dee8645169877a744067fa1924b1dc170cb8293ba988c43"
   },
   "https://www.dasweltauto.ro/vehicle/1019208890": {
     "evaluation": {
@@ -735,43 +693,43 @@
       "matches": false,
       "mileage": 135600,
       "price": 18900,
-      "reason": "Anunțul nu îndeplinește criteriile deoarece motorizarea este diesel în loc de 1.5 TSI, iar kilometrajul depășește limita de 90.000 km.",
-      "reliability_reason": "Motorizările diesel TDI sunt fiabile, dar sistemele adiacente de emisii și transmisia DSG pot genera costuri de întreținere ridicate la un rulaj mare.",
+      "reason": "Mașina este echipată cu motor diesel (TDI), iar kilometrajul de 135.600 km depășește limita maximă admisă de 90.000 km.",
+      "reliability_reason": "Motorizările diesel TDI sunt fiabile, însă sistemele de control al emisiilor și complexitatea cutiei DSG necesită mentenanță riguroasă la rulaje mari.",
       "reliability_score": 60,
       "title": "VW T-Roc Style TDI 4MOTION DSG",
       "year": 2022
     },
-    "fingerprint": "7048948045dbd1ca6c08e327c544032c47e152d643881c927b20c540ffe2a8b4"
+    "fingerprint": "23953bc22e44366b350de636f23667bad7a00d199f3c5fa707a877b35e4bc01c"
   },
   "https://www.dasweltauto.ro/vehicle/1019209018": {
-    "detail_fingerprint": "c01e1018190c9d5e5a84247e0d02297a5c96bfe25bd20088e825339cc1794050",
+    "detail_fingerprint": "22384cdc9b399602d2a6f6d181eb630a33020ef92a652c61946975cee236ca23",
     "evaluation": {
       "engine": "1.5 TFSI",
       "matches": true,
       "mileage": 27916,
       "price": 19900,
-      "reason": "Anunțul îndeplinește toate criteriile: modelul Audi A3 (generația 8Y), motor 1.5 TFSI, cutie automată S-Tronic, sub 90.000 km și sub 21.000 EUR.",
-      "reliability_reason": "Motorizarea 1.5 TFSI și transmisia S-Tronic cu 7 trepte sunt fiabile, deși necesită întreținere riguroasă conform specificațiilor producătorului.",
+      "reason": "Anunțul îndeplinește toate criteriile: modelul este Audi A3, motorul este 1.5 TFSI (benzină), cutia este automată S-Tronic, kilometrajul este sub 90.000 km și prețul este sub 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TSI/TFSI și cutia DSG cu 7 trepte (DQ200) sunt fiabile per ansamblu, dar cutia poate prezenta uzură prematură la ambreiaje în regim urban intens.",
       "reliability_score": 80,
       "title": "Audi A3 Sportback 35 TFSI",
       "year": 2021
     },
-    "fingerprint": "9f0270784f4034a309c81db956bcac1149c948587c0f8aba1ac0d1868cf261ac"
+    "fingerprint": "cb03841417a1fdab450b1c6990404f80d6c3c03f78f07fae71cf0feb1fb4675f"
   },
   "https://www.dasweltauto.ro/vehicle/1019400353": {
-    "detail_fingerprint": "0714c9b1fb0568feaa9bcf6a649bfab2504fc20be14e65914024a3364ae53e4f",
+    "detail_fingerprint": "49ae97f57af2902010fb8bbb1e4ece11578d1a2143c6e65dc79f84b487cb4e43",
     "evaluation": {
-      "engine": "1.5 TSI",
+      "engine": "1.5 TFSI",
       "matches": false,
       "mileage": 7575,
       "price": 27500,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR impusă prin cerințe.",
-      "reliability_reason": "Motorizarea 1.5 TSI și cutia DSG sunt mature și fiabile în configurația actuală, însă noile sisteme electronice pot prezenta erori software ocazionale.",
+      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită în cerințe.",
+      "reliability_reason": "Motorul 1.5 TSI/TFSI combinat cu transmisia DSG este o variantă modernă și echilibrată, dar poate prezenta probleme ocazionale la ambreiaje sau sistemele electronice.",
       "reliability_score": 75,
       "title": "Audi A3 Limuzina 30 TFSI",
       "year": 2026
     },
-    "fingerprint": "0dd877f7d15c7c6f2608731a55f0748ed581debfde2ab63d0c8feaa46b67e593"
+    "fingerprint": "de3a192c175f0198dcdfdc2fb0e9e8aa031b0dfd9dfa60a167b5df07c789c24e"
   },
   "https://www.dasweltauto.ro/vehicle/1019400407": {
     "evaluation": {
@@ -779,13 +737,13 @@
       "matches": false,
       "mileage": 77841,
       "price": 18500,
-      "reason": "Anunțul prezintă un motor diesel, care a fost exclus explicit prin cerințele utilizatorului.",
-      "reliability_reason": "Motorul 2.0 TDI și transmisia DSG sunt fiabile, dar motorizarea diesel nu corespunde criteriilor stabilite.",
-      "reliability_score": 70,
+      "reason": "Anunțul respinge cerințele deoarece vehiculul utilizează un motor diesel, iar criteriile obligatorii acceptă exclusiv motorizări pe benzină.",
+      "reliability_reason": "Motorul 2.0 TDI este fiabil, însă a fost respins din procesul de selecție deoarece solicitarea viza exclusiv variantele pe benzină.",
+      "reliability_score": 65,
       "title": "VW Golf Life 2.0 TDI DSG",
       "year": 2022
     },
-    "fingerprint": "0b656d5a2cd8f3a57161175c7908390382df2e8dbadf95638271310580ed9fee"
+    "fingerprint": "c3cc6858b2b93352da5e5fcb4f765a0dd85086aadda663d9c2d71828b0cd03e2"
   },
   "https://www.dasweltauto.ro/vehicle/1019400408": {
     "evaluation": {
@@ -793,13 +751,13 @@
       "matches": false,
       "mileage": 109677,
       "price": 18500,
-      "reason": "Mașina este echipată cu motorizare diesel, care este exclusă conform criteriilor, iar kilometrajul depășește limita de 90.000 km.",
-      "reliability_reason": "Motorul 2.0 TDI din generația actuală este fiabil, dar complexitatea sistemelor de emisii poate genera costuri de întreținere pe termen lung.",
+      "reason": "Anunțul respinge motorizarea diesel și kilometrajul depășește limita de 90.000 km.",
+      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar complexitatea sistemelor de emisii adaugă riscuri de întreținere pe termen lung.",
       "reliability_score": 75,
       "title": "VW Golf Style 2.0 TDI DSG",
       "year": 2022
     },
-    "fingerprint": "f45b64ce7618e21ddc26c1e895c98798146db1c9351f8685e6a373068c85cfef"
+    "fingerprint": "45d9e806bee4073a9e379110cea562a6455492549064f893f211a0a9e54481cf"
   },
   "https://www.dasweltauto.ro/vehicle/1019400409": {
     "evaluation": {
@@ -807,13 +765,13 @@
       "matches": false,
       "mileage": 83078,
       "price": 18500,
-      "reason": "Anunțul conține un motor diesel, iar cerința specifică acceptă doar motorizări pe benzină.",
-      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar sistemele complexe de control al emisiilor pot genera costuri de întreținere pe termen lung.",
+      "reason": "Anunțul prezintă un motor diesel, iar cerințele impun exclusiv motorizări pe benzină.",
+      "reliability_reason": "Motorul 2.0 TDI din generația EA288 este considerat fiabil, însă a fost respins din cauza criteriului de combustibil.",
       "reliability_score": 75,
       "title": "VW Noul Golf Style 2.0 TDI DSG",
       "year": 2020
     },
-    "fingerprint": "7db67913d959bf367e66630e63a3a08b841944b27505baf0988be5ad9c50d78d"
+    "fingerprint": "2b2d0ec2329161381fbf546e801414085bb01ad269e51b8f17507420406eb09e"
   },
   "https://www.dasweltauto.ro/vehicle/1019400419": {
     "evaluation": {
@@ -822,12 +780,12 @@
       "mileage": 48789,
       "price": 21400,
       "reason": "Prețul de 21.400 EUR depășește limita maximă stabilită de 21.000 EUR.",
-      "reliability_reason": "Combinația motorului 1.5 TSI cu transmisia DSG este fiabilă, dar necesită mentenanță riguroasă a cutiei de viteze pentru a evita problemele de mecatronică.",
+      "reliability_reason": "Combinația motorului 1.5 TSI cu transmisia DSG este modernă și eficientă, însă necesită întreținere riguroasă a cutiei de viteze pentru a evita problemele de mecatronică.",
       "reliability_score": 75,
       "title": "VW T-Roc Life 1.5 TSI DSG",
       "year": 2023
     },
-    "fingerprint": "70647271b61827a63d4bd28a06ad3492cf192012cfd05dc60502f202555439d8"
+    "fingerprint": "b206eff84f875bfdec960fdb584aa777868a9b2c3d53c45951f228b33a8cb493"
   },
   "https://www.dasweltauto.ro/vehicle/1019400423": {
     "evaluation": {
@@ -835,42 +793,41 @@
       "matches": false,
       "mileage": 68457,
       "price": 22500,
-      "reason": "Anunțul prezintă un motor diesel, iar prețul depășește limita stabilită de 21.000 EUR.",
-      "reliability_reason": "Motorizările diesel TDI sunt fiabile, dar sistemele de post-tratare a gazelor pot necesita mentenanță costisitoare la rulaj ridicat.",
+      "reason": "Anunțul prezintă un motor diesel, care este exclus explicit, iar prețul depășește limita de 21.000 EUR.",
+      "reliability_reason": "Motorul diesel 2.0 TDI este fiabil, însă fiabilitatea generală este afectată de complexitatea sistemelor de emisii și posibile probleme electronice.",
       "reliability_score": 75,
       "title": "Audi A3 Sportback 35 TDI",
       "year": 2022
     },
-    "fingerprint": "1fb455dd383a2008c4c35d2bc86ef6303bf99ea463df8cc092dc1e0563b8bd11"
+    "fingerprint": "51182ec9f719db297d9d750b037934e8eafdeddc498b6b4144a7cce253ab6d2c"
   },
   "https://www.dasweltauto.ro/vehicle/1019400443": {
-    "detail_fingerprint": "eb07d5d0a2fe2d85849e0dce3e5da4ab849c1039a4b8acf39d4055ddd843b567",
     "evaluation": {
-      "engine": "1.5 TFSI",
+      "engine": "TFSI",
       "matches": false,
       "mileage": 467,
       "price": 24950,
-      "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
-      "reliability_reason": "Combinația motorului 1.5 TSI/TFSI cu cutia automată DSG este bine stabilită, deși pot apărea probleme minore de software sau mici ezitări ale transmisiei la viteze reduse.",
-      "reliability_score": 85,
+      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită pentru achiziție.",
+      "reliability_reason": "Motorul 1.0 TFSI (30 TFSI) este fiabil, însă cutia DSG necesită întreținere riguroasă pentru a evita uzura prematură.",
+      "reliability_score": 75,
       "title": "Audi A3 Sportback Intense TFSI 85 kW",
-      "year": 2026
+      "year": 2024
     },
-    "fingerprint": "2d37e4b7365ee5159e402584d8b8c106bcab04ad582c4ef9fef5943f26516016"
+    "fingerprint": "eb3fc98160b3b76f0b16be0911eb447e6e832bb912b22ed57ab06f6a7e120001"
   },
   "https://www.dasweltauto.ro/vehicle/1019400456": {
     "evaluation": {
-      "engine": "1.5 TFSI",
+      "engine": "35 TFSI",
       "matches": false,
       "mileage": 32543,
       "price": 25500,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR.",
-      "reliability_reason": "Combinația motorului 1.5 TFSI cu transmisia S-Tronic este general fiabilă, deși pot apărea probleme minore la mecatronică sau senzorii sistemului mild-hybrid.",
+      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită prin criterii.",
+      "reliability_reason": "Motorul 1.5 TFSI asociat cu transmisia S-Tronic este fiabil, însă cutia necesită mentenanță riguroasă pentru a evita uzura prematură a mecatronicii.",
       "reliability_score": 75,
       "title": "Audi A3 Sportback 35 TFSI",
       "year": 2025
     },
-    "fingerprint": "8460a0f92ccc7b010a078ac2eb06e00036ecf18d01cdf1430074e709efe01180"
+    "fingerprint": "9359027245c4f011326fc413c650108778311d9032e5afacf4c356679f2beff5"
   },
   "https://www.dasweltauto.ro/vehicle/1019903874": {
     "evaluation": {
@@ -878,13 +835,13 @@
       "matches": false,
       "mileage": 0,
       "price": 28000,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită prin cerințe.",
-      "reliability_reason": "Motorul 1.5 TSI este fiabil, dar sistemul mild-hybrid și cutia DSG necesită mentenanță riguroasă pentru a evita problemele pe termen lung.",
+      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul nu este specificat.",
+      "reliability_reason": "Motorul 1.5 TSI/eTSI cu transmisie DSG este o combinație matură, însă sistemele mild-hybrid și electronica complexă pot ridica uneori probleme de fiabilitate pe termen lung.",
       "reliability_score": 75,
       "title": "VW T-Roc Life 1.5 eTSI DSG",
       "year": 2026
     },
-    "fingerprint": "5df259806d2d75679c3b6fb1deab042f8d97b4f2b42b73bea536e0ffcb5e2dcf"
+    "fingerprint": "9d8113f7859478250019eca0a4b6e59553d04ef4a6c45f7d44fb815de87a847b"
   },
   "https://www.dasweltauto.ro/vehicle/1019903896": {
     "evaluation": {
@@ -892,13 +849,13 @@
       "matches": false,
       "mileage": 0,
       "price": 30800,
-      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul nu este specificat în anunț.",
-      "reliability_reason": "Motorul 1.5 TSI este fiabil, însă sistemul hibrid plug-in adaugă complexitate suplimentară.",
-      "reliability_score": 75,
+      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul nu este specificat.",
+      "reliability_reason": "Sistemele hibride plug-in sunt complexe și pot prezenta probleme electronice sau software suplimentare față de variantele pe benzină simple.",
+      "reliability_score": 70,
       "title": "VW Golf Prime 1.5 TSI DSG PHEV",
       "year": 2026
     },
-    "fingerprint": "e805109be3a8411b8308663d8b64151c14d4e37a85cfb80729c6cfeaa1807ebd"
+    "fingerprint": "732fd9199e1036027c73c628cc7b9be7ebdbefeb2027daa807018f6e3f18cb12"
   },
   "https://www.dasweltauto.ro/vehicle/1019903953": {
     "evaluation": {
@@ -906,13 +863,13 @@
       "matches": false,
       "mileage": 9825,
       "price": 33900,
-      "reason": "Anunțul a fost respins deoarece motorul 2.0 TSI nu corespunde specificației cerute de 1.5 TSI și prețul depășește pragul maxim de 21.000 EUR.",
-      "reliability_reason": "Motorul 2.0 TSI (EA888) și transmisia DSG sunt fiabile, însă complexitatea ridicată a versiunii R implică costuri de întreținere și riscuri mai mari pe termen lung.",
+      "reason": "Anunțul nu respectă criteriile pentru că motorizarea 2.0 TSI nu este acceptată pentru modelul T-Roc și prețul depășește limita de 21.000 EUR.",
+      "reliability_reason": "Motorul 2.0 TSI și transmisia DSG cu ambreiaje umede sunt fiabile, dar performanța ridicată implică uzură mai rapidă la un regim sportiv de utilizare.",
       "reliability_score": 75,
       "title": "VW T-Roc R 2.0 TSI 4Mot DSG",
       "year": 2023
     },
-    "fingerprint": "5a5a9e6cbc1e45a06687561718a494844d4262d9a79be64a2fd66cdf122d37e8"
+    "fingerprint": "f66a1a285fce21df2afdff7d56bf82a20786e0abb6549d046fe18528979fbcc6"
   },
   "https://www.dasweltauto.ro/vehicle/1019903963": {
     "evaluation": {
@@ -920,13 +877,13 @@
       "matches": false,
       "mileage": 0,
       "price": 31990,
-      "reason": "Prețul depășește bugetul de 21.000 EUR, iar kilometrajul nu este specificat în anunț.",
-      "reliability_reason": "Combinația motorului 1.5 TSI/eTSI cu transmisia DSG este modernă și eficientă, dar sistemul mild-hybrid și cutia DSG pot necesita mentenanță riguroasă pe termen lung.",
+      "reason": "Prețul depășește limita maximă de 21.000 EUR, iar kilometrajul nu este specificat în anunț.",
+      "reliability_reason": "Motorizarea 1.5 TSI/eTSI cu transmisie DSG este fiabilă, dar sistemul mild-hybrid poate prezenta erori electronice izolate.",
       "reliability_score": 75,
       "title": "VW T-Roc Life 1.5 eTSI DSG",
       "year": 0
     },
-    "fingerprint": "9b9ca83934ddc1892836cefb1f251bb693966aee38c645c378ba7d0be0999e1d"
+    "fingerprint": "6dbfef752ef703ec41780db81c18bb803d3500d64846c6d4617ba06d6aae9985"
   },
   "https://www.dasweltauto.ro/vehicle/1019903987": {
     "evaluation": {
@@ -934,13 +891,13 @@
       "matches": false,
       "mileage": 0,
       "price": 26850,
-      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul nu este specificat.",
-      "reliability_reason": "Motorul 1.5 TSI și cutia DSG sunt în general fiabile, dar sistemele mild-hybrid pot prezenta erori electronice ocazionale.",
+      "reason": "Prețul depășește limita maximă de 21.000 EUR, iar kilometrajul nu este specificat.",
+      "reliability_reason": "Motorul 1.5 TSI/eTSI este fiabil, însă transmisia DSG necesită mentenanță riguroasă pentru a evita uzura prematură.",
       "reliability_score": 75,
       "title": "VW Golf Prime 1.5 Hybrid",
       "year": 0
     },
-    "fingerprint": "684be3b62cdacfa1dcb8d950ca0d906fec64726a0d8a668ad2ae31447ada957e"
+    "fingerprint": "ebbf194fbe823cb00114b492e38a831b32264775aa1089e2df60a40ac7d4edb1"
   },
   "https://www.dasweltauto.ro/vehicle/1020201851": {
     "evaluation": {
@@ -948,13 +905,13 @@
       "matches": false,
       "mileage": 85232,
       "price": 19900,
-      "reason": "Anunțul prezintă o motorizare diesel, în timp ce cerința specifică exclusiv motoare pe benzină.",
-      "reliability_reason": "Motorul 2.0 TDI este recunoscut ca fiind fiabil, însă sistemele complexe de reducere a emisiilor pot necesita întreținere costisitoare în timp.",
+      "reason": "Anunțul prezintă o motorizare diesel, care este exclusă conform criteriilor stabilite.",
+      "reliability_reason": "Motorul 2.0 TDI (EA288) este fiabil, însă transmisia DSG necesită mentenanță riguroasă pentru a evita problemele de mecatronică.",
       "reliability_score": 75,
       "title": "VW Golf Variant Style 2.0 TDI DSG",
       "year": 2022
     },
-    "fingerprint": "0dce309c816e4047d25e16c9fcd984707e65cd28743798f0f332c8bd6d35e8ed"
+    "fingerprint": "f2c0b6b3fe392e9338013125b6a5ce93c1c65119942a7389edf98f744c99b138"
   },
   "https://www.dasweltauto.ro/vehicle/1021302036": {
     "evaluation": {
@@ -1004,13 +961,13 @@
       "matches": false,
       "mileage": 125400,
       "price": 23450,
-      "reason": "Mașina utilizează motorizare diesel, depășește plafonul de preț și kilometraj, iar modelul Alltrack nu se încadrează în specificațiile solicitate.",
-      "reliability_reason": "Motorul 2.0 TDI și cutia DSG sunt în general fiabile, dar motorizarea diesel nu a fost solicitată în cerințe.",
-      "reliability_score": 75,
+      "reason": "Anunțul nu îndeplinește criteriile privind tipul de combustibil (este diesel), depășește bugetul maxim și are un rulaj peste limita admisă.",
+      "reliability_reason": "Motorizările 2.0 TDI sunt fiabile pe termen lung, însă complexitatea sistemelor de control al emisiilor poate genera costuri de întreținere suplimentare.",
+      "reliability_score": 70,
       "title": "VW Golf Var.Alltrack 2.0 TDI DSG",
       "year": 2023
     },
-    "fingerprint": "61a3b97b7874c26412cc559e8a9b208d1596675039f9b553fb2b86802b29d132"
+    "fingerprint": "7b61343ce91934a92a3f244822b706ed5b83c534c57f53058a92c8845eaa48eb"
   },
   "https://www.dasweltauto.ro/vehicle/1021702074": {
     "evaluation": {
@@ -1018,13 +975,13 @@
       "matches": false,
       "mileage": 88441,
       "price": 21950,
-      "reason": "Anunțul nu respectă criteriile: prețul depășește limita de 21.000 EUR, iar motorizarea 2.0 TSI nu este acceptată pentru modelul T-Roc.",
-      "reliability_reason": "Motorul 2.0 TSI și transmisia DSG au o reputație generală bună, însă sunt cunoscute pentru costuri de mentenanță ridicate la rulaje mai mari.",
+      "reason": "Anunțul nu îndeplinește criteriile de preț, iar motorizarea 2.0 TSI nu este acceptată pentru modelul T-Roc.",
+      "reliability_reason": "Motorul 2.0 TSI și cutia DSG sunt robuste, însă fiabilitatea pe termen lung a sistemului de tracțiune integrală 4Motion necesită întreținere atentă.",
       "reliability_score": 75,
       "title": "VW T-Roc Style 2.0 TSI 4Mot DSG",
       "year": 2022
     },
-    "fingerprint": "f9ce4d2111cb9b391238cd9c43a98f42fb2ce336e83f34bed49de7310eea3bf8"
+    "fingerprint": "22d43ebbaf9f2b27b564a7e32da64a8e1bc13624dadb072a98946dd16ab51b83"
   },
   "https://www.dasweltauto.ro/vehicle/1021702326": {
     "evaluation": {
@@ -1032,13 +989,13 @@
       "matches": false,
       "mileage": 101650,
       "price": 19450,
-      "reason": "Kilometrajul de 101.650 km depășește limita maximă de 90.000 km.",
-      "reliability_reason": "Motorizarea 1.5 TSI/eTSI împreună cu transmisia DSG este o combinație matură, dar sistemul mild-hybrid adaugă o complexitate electronică suplimentară.",
+      "reason": "Kilometrajul depășește limita maximă admisă de 90.000 km.",
+      "reliability_reason": "Motorul 1.5 eTSI și transmisia DSG sunt fiabile, dar sistemele mild-hybrid complexe pot genera costuri de întreținere suplimentare.",
       "reliability_score": 75,
       "title": "VW Golf Life 1.5 eTSI ACT DSG mild hyb",
       "year": 2023
     },
-    "fingerprint": "a61ac96381ce3d981872a9efd730ff78ca362b81a0f37202cd2965bee9c78ef1"
+    "fingerprint": "fd6156e985f9f90f369ad3ca62097120426850f2c8ba7bd817729270d34330c1"
   },
   "https://www.dasweltauto.ro/vehicle/1021702327": {
     "evaluation": {
@@ -1046,41 +1003,13 @@
       "matches": true,
       "mileage": 62646,
       "price": 19950,
-      "reason": "Masina respectă modelul, motorizarea, tipul de cutie, limita de kilometri și bugetul stabilite.",
-      "reliability_reason": "Motorizarea 1.5 eTSI este eficientă, însă sistemul mild-hybrid și cutia DSG pot prezenta complexitate tehnică pe termen lung.",
+      "reason": "Masina respecta modelul, motorizarea, tipul de transmisie, plafonul de pret si limita de kilometri.",
+      "reliability_reason": "Motorul 1.5 eTSI si transmisia DSG sunt in general fiabile, desi sistemul mild-hybrid aduce o complexitate electronica suplimentara.",
       "reliability_score": 75,
       "title": "VW Golf Life 1.5 eTSI ACT DSG mild hyb",
       "year": 2023
     },
-    "fingerprint": "b4639dda79018fc597447b3207932b2e937179c1e33c034076d484850463547c"
-  },
-  "https://www.dasweltauto.ro/vehicle/1021702335": {
-    "evaluation": {
-      "engine": "1.5 TSI",
-      "matches": false,
-      "mileage": 119951,
-      "price": 13950,
-      "reason": "Kilometrajul depășește limita de 90.000 km și cutia de viteze nu este specificată în anunț.",
-      "reliability_reason": "Motorul 1.5 TSI este fiabil, însă transmisia DSG necesită mentenanță riguroasă pentru a evita problemele uzuale de mecatronică.",
-      "reliability_score": 75,
-      "title": "VW Golf Life 1.5 TSI ACT",
-      "year": 2022
-    },
-    "fingerprint": "be7e1cfcfe1b5727878a229d603f317af33c6cad84c6c6f889ed114ef0a7d2f5"
-  },
-  "https://www.dasweltauto.ro/vehicle/1021702363": {
-    "evaluation": {
-      "engine": "1.4 TSI Plug-in Hybrid",
-      "matches": false,
-      "mileage": 55497,
-      "price": 19300,
-      "reason": "Modelul GTE este hibrid plug-in, nefiind inclus în lista motorizărilor acceptate de 1.4 sau 1.5 TSI/TFSI pe benzină.",
-      "reliability_reason": "Sistemul hibrid și transmisia DSG sunt fiabile, dar tehnologia complexă implică costuri de întreținere și riscuri mai mari pe termen lung.",
-      "reliability_score": 75,
-      "title": "VW Golf GTE",
-      "year": 2021
-    },
-    "fingerprint": "fdc9ddb8b87aaf2bebe08ba157c59f7f9c6f7d50b7b16ca9844aaef79e843f06"
+    "fingerprint": "3c5319f46918573a9b9f6fc24c5c1d2c9c86d240278d1c3b4cafe5862615b8b2"
   },
   "https://www.dasweltauto.ro/vehicle/1021702400": {
     "evaluation": {
@@ -1088,27 +1017,27 @@
       "matches": false,
       "mileage": 74642,
       "price": 17500,
-      "reason": "Motorizarea 1.0 TSI nu este acceptată, cerința fiind pentru 1.4 sau 1.5 TSI/TFSI.",
-      "reliability_reason": "Motorul 1.0 eTSI este eficient, dar complexitatea sistemului mild-hybrid și a cutiei DSG pot genera costuri de întreținere pe termen lung.",
+      "reason": "Anunțul nu respectă criteriul motorizării, fiind prezentat un motor 1.0 eTSI în loc de 1.4 sau 1.5 TSI/eTSI solicitat.",
+      "reliability_reason": "Motorul 1.0 TSI este fiabil, dar complexitatea sistemului mild-hybrid și a cutiei DSG pot genera costuri de întreținere pe termen lung.",
       "reliability_score": 75,
       "title": "VW Golf Life 1.0 eTSI DSG mild hyb TD",
       "year": 2023
     },
-    "fingerprint": "257984c6b3ea51d72098450ed7d529d205600acda2214f8ba1f777c1a130c487"
+    "fingerprint": "e160bf1232866d639e9499f32a5c8e66c2565d4a571136a495342dd4237d021a"
   },
   "https://www.dasweltauto.ro/vehicle/1021702405": {
     "evaluation": {
-      "engine": "30 TDI",
+      "engine": "TDI",
       "matches": false,
       "mileage": 87148,
       "price": 15900,
-      "reason": "Anunțul prezintă un motor diesel, în timp ce cerința este strict pentru motorizări pe benzină.",
-      "reliability_reason": "Motorizările diesel TDI sunt fiabile, dar sistemele complexe de control al emisiilor pot genera probleme pe termen lung.",
-      "reliability_score": 60,
+      "reason": "Mașina este echipată cu motorizare diesel (TDI), iar cerința specifică exclusiv motorizări pe benzină.",
+      "reliability_reason": "Motoarele diesel TDI de la Grupul VW sunt fiabile, dar sistemele de post-tratare a emisiilor pot deveni problematice în regim de utilizare urbană.",
+      "reliability_score": 70,
       "title": "Audi A3 Sportback 30 TDI",
       "year": 2022
     },
-    "fingerprint": "4dd2de50be3e4af59d671a20319e58fd7478baa05123dacfa67a69bdc6036e93"
+    "fingerprint": "8be539cea097f150b7c8563ecaf4be0c7c336c8d91f02a52b70e3950d7ab8884"
   },
   "https://www.dasweltauto.ro/vehicle/1022002043": {
     "evaluation": {
@@ -1116,13 +1045,13 @@
       "matches": false,
       "mileage": 30200,
       "price": 24900,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită prin cerințe.",
-      "reliability_reason": "Motorul 1.5 TSI combinat cu sisteme hibride este modern, însă complexitatea sistemului PHEV poate ridica probleme tehnice pe termen lung.",
+      "reason": "Prețul depășește pragul maxim de 21.000 EUR stabilit.",
+      "reliability_reason": "Motorizarea 1.5 TSI și transmisia DSG sunt fiabile, dar sistemele hibride plug-in aduc o complexitate tehnică suplimentară.",
       "reliability_score": 75,
       "title": "VW Golf Life 1.5 TSI DSG PHEV TD",
       "year": 2025
     },
-    "fingerprint": "1e0f9f1cdcdae054f47dfe0d2b3699ad84b1a76a967f4b7b4c9ad0bc97fcafc6"
+    "fingerprint": "a584f79cb2a4e22bc4d68058327503ba739cac2a82c30c880248cfbaa656ddc5"
   },
   "https://www.dasweltauto.ro/vehicle/1022002072": {
     "evaluation": {
@@ -1130,13 +1059,13 @@
       "matches": false,
       "mileage": 28580,
       "price": 22950,
-      "reason": "Anunțul nu îndeplinește criteriile deoarece motorizarea 1.0 TSI este exclusă, iar prețul depășește limita de 21.000 EUR.",
-      "reliability_reason": "Motorul 1.0 TSI are o fiabilitate decentă, dar transmisia DSG poate necesita mentenanță riguroasă pe parcursul utilizării.",
-      "reliability_score": 60,
+      "reason": "Anunțul nu respectă criteriile: prețul depășește limita de 21.000 EUR, iar motorizarea 1.0 TSI este exclusă pentru modelul T-Roc.",
+      "reliability_reason": "Motorul 1.0 TSI este o unitate fiabilă, dar nu îndeplinește cerințele specifice pentru acest model.",
+      "reliability_score": 75,
       "title": "VW T-Roc Advanced 1.0 TSI",
       "year": 2025
     },
-    "fingerprint": "1a1043a27d9ab114dc932890dbb7e605bfeafab6bc39e143a77e3c22d9dcc914"
+    "fingerprint": "da8062efd97c5359133800c10fdbdeddfdf8eb2243b9a97910999bdb73855554"
   },
   "https://www.dasweltauto.ro/vehicle/1022002083": {
     "evaluation": {
@@ -1144,13 +1073,13 @@
       "matches": false,
       "mileage": 12883,
       "price": 29900,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită prin cerințe.",
-      "reliability_reason": "Motorizarea 1.5 TSI/eTSI cu transmisie DSG este fiabilă, însă sistemele electrice complexe pe noile modele pot genera erori software ocazionale.",
+      "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TSI și transmisia DSG sunt fiabile, însă tehnologia mild-hybrid eTSI este relativ nouă și necesită monitorizare pe termen lung.",
       "reliability_score": 75,
       "title": "VW Noul T-Roc Life 1.5 eTSI DSG TD",
       "year": 2025
     },
-    "fingerprint": "2628ffee170b0b0f1fdda898a589c44304832e57289c68a1ee0bce4f899e048f"
+    "fingerprint": "28a8c77a3c28259dec0852b7b035ba46b6fa5d0a3a778c230ebfb97e90aa4ab1"
   },
   "https://www.dasweltauto.ro/vehicle/1022002108": {
     "evaluation": {
@@ -1158,13 +1087,13 @@
       "matches": false,
       "mileage": 26114,
       "price": 50200,
-      "reason": "Anunțul depășește bugetul maxim de 21.000 EUR și modelul Golf R nu face parte din gama de motorizări acceptate.",
-      "reliability_reason": "Motorul 2.0 TSI este performant și fiabil, însă întreținerea unei versiuni de înaltă performanță precum R poate fi mai costisitoare pe termen lung.",
+      "reason": "Prețul depășește limita de 21.000 EUR, iar motorizarea 2.0 TSI nu se încadrează în specificațiile solicitate.",
+      "reliability_reason": "Motorul 2.0 TSI este performant și fiabil, însă întreținerea unei versiuni R este semnificativ mai costisitoare decât a variantelor standard.",
       "reliability_score": 75,
       "title": "VW Golf R 2.0 TSI DSG7",
       "year": 2025
     },
-    "fingerprint": "0073a4c65bc777e630e790e8c608ea2ec2ae75a509d29245c515c0b35100028c"
+    "fingerprint": "968b34cff2d6d2f8c5dafad4bb3b8b518e3475d6e03c3ceb82b4ffee101ca951"
   },
   "https://www.dasweltauto.ro/vehicle/1022002111": {
     "evaluation": {
@@ -1173,12 +1102,12 @@
       "mileage": 12974,
       "price": 34950,
       "reason": "Prețul depășește limita maximă de 21.000 EUR.",
-      "reliability_reason": "Motorul 1.5 eTSI și cutia DSG sunt în general fiabile, dar tehnologia mild-hybrid recentă poate ascunde necunoscute pe termen lung.",
-      "reliability_score": 75,
+      "reliability_reason": "Motorul 1.5 TSI/eTSI și cutia DSG sunt în general fiabile, dar tehnologia mild-hybrid și cutiile DSG moderne pot prezenta ocazional mici probleme electronice.",
+      "reliability_score": 80,
       "title": "VW T-Roc R-Line 1.5 eTSI DSG",
       "year": 2025
     },
-    "fingerprint": "e2661078f637122ce93548865dbf62f02d9215bcffec8d9ff6b251a05da79ff7"
+    "fingerprint": "01698f93c2226bc0c200c7fdc4e4cae42c54e378377a2cfa99bdfed0d3ac714a"
   },
   "https://www.dasweltauto.ro/vehicle/1022002142": {
     "evaluation": {
@@ -1186,13 +1115,13 @@
       "matches": false,
       "mileage": 2603,
       "price": 31300,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită în cerințe.",
-      "reliability_reason": "Motorul 1.5 TSI/TFSI combinat cu transmisia DSG este o variantă matură și fiabilă, deși cutia necesită mentenanță riguroasă.",
+      "reason": "Prețul depășește limita maximă de 21.000 EUR impusă prin cerințe.",
+      "reliability_reason": "Combinația motor 1.5 TFSI cu transmisia S-Tronic este fiabilă, însă fiabilitatea pe termen lung a noii generații 8Y este încă în curs de confirmare.",
       "reliability_score": 75,
       "title": "Audi A3 Limuzina Advanced 35 TFSI",
       "year": 2025
     },
-    "fingerprint": "21f1fd3f8599e688ed9cd4a67c4f0fdb8778004b087d311c5c900fc2c447d25d"
+    "fingerprint": "8dc2ea461ab6701db6f0ae1846e5274cd86082b840caf8ece494f895e8357e96"
   },
   "https://www.dasweltauto.ro/vehicle/1022002242": {
     "evaluation": {
@@ -1200,13 +1129,28 @@
       "matches": false,
       "mileage": 146467,
       "price": 13200,
-      "reason": "Anunțul a fost respins deoarece motorizarea 1.0 TSI nu este acceptată pentru modelul T-Roc, iar kilometrajul depășește limita de 90.000 km.",
-      "reliability_reason": "Motorul 1.0 TSI este fiabil, dar complexitatea cutiilor DSG și rulajul ridicat pot genera costuri de mentenanță semnificative în timp.",
-      "reliability_score": 65,
+      "reason": "Anunțul nu îndeplinește criteriul de motorizare 1.5 TSI și depășește limita de kilometri impusă.",
+      "reliability_reason": "Motorul 1.0 TSI este fiabil, dar are o sarcină ridicată pe caroseria T-Roc, iar transmisia DSG necesită mentenanță riguroasă.",
+      "reliability_score": 60,
       "title": "VW T-Roc Design 1.0 TSI",
       "year": 2019
     },
-    "fingerprint": "4b7007520323c935e413e40f08a930e55534dbab4dba2dc726e39799bf1c7443"
+    "fingerprint": "20bf9e18de6d7106b5e88c885d144b1d6c89bf04716f2ff62c01b4fb1b4d302e"
+  },
+  "https://www.dasweltauto.ro/vehicle/1022300260": {
+    "detail_fingerprint": "70a34d5376f8baa7a1ddeb26dff6084759b7ed9b64ad6e09900cc1f10da527b3",
+    "evaluation": {
+      "engine": "1.968 cm³",
+      "matches": false,
+      "mileage": 58830,
+      "price": 21999,
+      "reason": "Anunțul specifică tipul de combustibil diesel și o capacitate cilindrică de 1.968 cm³, încălcând criteriul obligatoriu pentru motoare pe benzină.",
+      "reliability_reason": "Motorul 2.0 TDI este în general fiabil, dar mașina depășește limita de preț stabilită.",
+      "reliability_score": 75,
+      "title": "VW Golf VIII Lim. Move",
+      "year": 2024
+    },
+    "fingerprint": "a62b88fb70bc3805bb990c3d36096d09ae275f624a75da5e517b5e73de260171"
   },
   "https://www.dasweltauto.ro/vehicle/1022500025": {
     "evaluation": {
@@ -1215,12 +1159,12 @@
       "mileage": 8046,
       "price": 23837,
       "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
-      "reliability_reason": "Motorul 1.5 eTSI și cutia DSG sunt în general fiabile, dar sistemul mild-hybrid adaugă complexitate electronică suplimentară.",
+      "reliability_reason": "Combinația motor 1.5 eTSI cu transmisia DSG este modernă și eficientă, dar sistemul mild-hybrid poate genera probleme electronice minore.",
       "reliability_score": 75,
       "title": "VW Golf Var. Life mildHy.1.5 eTSI DSG",
       "year": 2026
     },
-    "fingerprint": "9ee985afcc8d0ce3dd75eb3a12ee1115afd89fd40399459afc28f9e2baae4782"
+    "fingerprint": "ddf005faeaf3055fd16f37b4fbc970fbd05540722c02b40f5008e8543937a2fa"
   },
   "https://www.dasweltauto.ro/vehicle/1023000030": {
     "evaluation": {
@@ -1228,13 +1172,13 @@
       "matches": false,
       "mileage": 75378,
       "price": 15750,
-      "reason": "Anunțul prezintă un motor diesel, care este exclus conform cerințelor de motorizare pe benzină.",
-      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar a fost respins strict din cauza neîncadrării în tipul de combustibil solicitat.",
+      "reason": "Anunțul prezintă un motor diesel, ceea ce contravine cerinței de a avea exclusiv motorizare pe benzină.",
+      "reliability_reason": "Motoarele 2.0 TDI din generațiile recente sunt fiabile, dar sistemele de post-tratare a gazelor pot necesita întreținere costisitoare în timp.",
       "reliability_score": 75,
       "title": "VW Golf Life 2.0 TDI",
       "year": 2022
     },
-    "fingerprint": "8fd27a06744ea8174482b4a0cb3497b8beba86b91e96bfa0dae943555dab5b27"
+    "fingerprint": "e576018fa2ae2ef9b2cf062bd26a9c14ca313c962465ee27e33d777fd43bcca3"
   },
   "https://www.dasweltauto.ro/vehicle/1023000034": {
     "evaluation": {
@@ -1242,70 +1186,41 @@
       "matches": false,
       "mileage": 2926,
       "price": 35500,
-      "reason": "Prețul depășește pragul maxim de 21.000 EUR.",
-      "reliability_reason": "Motorul 1.5 TSI/eTSI cu transmisie DSG este considerat fiabil, însă tehnologia mild-hybrid adaugă o complexitate electronică suplimentară.",
+      "reason": "Prețul de 35.500 EUR depășește limita maximă stabilită de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TSI împreună cu transmisia DSG sunt fiabile, dar sistemul mild-hybrid eTSI adaugă complexitate electronică suplimentară.",
       "reliability_score": 75,
       "title": "VW T-Roc R-Line 1.5 eTSI DSG",
       "year": 2025
     },
-    "fingerprint": "d73b64054eab16e7cb790de174215926968a52820a785be9f0d62268d29f196f"
+    "fingerprint": "9118aabebfb42d779388b7c3ebe3116263c0ecdf9c43a9b3e29f3e38d9206517"
   },
   "https://www.dasweltauto.ro/vehicle/1023000051": {
-    "detail_fingerprint": "a1f5aa8ec67a8a22d4c7284334215811afcf4d0011853057079f024767660f23",
     "evaluation": {
       "engine": "2.0 TDI",
       "matches": false,
       "mileage": 148193,
       "price": 14520,
-      "reason": "Anunțul nu îndeplinește criteriile deoarece mașina are motorizare diesel, transmisie manuală și depășește limita de kilometri impusă.",
-      "reliability_reason": "Motorul 2.0 TDI este fiabil pe termen lung, însă motorizarea diesel este exclusă prin cerințele utilizatorului.",
-      "reliability_score": 70,
+      "reason": "Anunțul prezintă o motorizare diesel și un rulaj care depășește limita impusă de 90.000 km.",
+      "reliability_reason": "Motorizarea diesel este exclusă din criteriile de selecție, deci nu se aplică scorul de fiabilitate pentru cerințele tale.",
+      "reliability_score": 0,
       "title": "VW Golf Variant 2,0 TDI Life",
       "year": 2022
     },
-    "fingerprint": "c6a9404fdddb9fa8ab97e8cd0be0be334b8101b7a262a8c0796683b25a42e5c7"
-  },
-  "https://www.dasweltauto.ro/vehicle/1023600219": {
-    "evaluation": {
-      "engine": "1.6 TDI",
-      "matches": false,
-      "mileage": 103873,
-      "price": 12990,
-      "reason": "Mașina este echipată cu motor diesel (TDI), iar kilometrajul depășește limita maximă de 90.000 km.",
-      "reliability_reason": "Motorul 1.6 TDI este fiabil, dar sistemele de post-tratare a emisiilor pot necesita întreținere costisitoare la rulaje mari.",
-      "reliability_score": 60,
-      "title": "VW Golf Comfortline 1.6 TDI",
-      "year": 2020
-    },
-    "fingerprint": "47fc67640001d6a2035aaae1367bb7f0da9a66a11f2247ac0c58226b15bca9a9"
+    "fingerprint": "5a8ab468b487b99a14a92b42f2851fd63da91040f2780f0b21263f78c93baede"
   },
   "https://www.dasweltauto.ro/vehicle/1025800290": {
     "evaluation": {
-      "engine": "TDI",
+      "engine": "2.0 TDI",
       "matches": false,
       "mileage": 140500,
       "price": 13790,
-      "reason": "Mașina este echipată cu motorizare diesel, care este exclusă conform criteriilor, iar kilometrajul depășește limita de 90.000 km.",
-      "reliability_reason": "Motorizarea TDI este fiabilă, dar utilizarea pe scară largă a sistemelor complexe de control al emisiilor poate genera costuri mari de întreținere pe termen lung.",
-      "reliability_score": 60,
-      "title": "VW Golf Life TDI",
+      "reason": "Mașina este echipată cu motorizare diesel, care este exclusă conform criteriilor, iar kilometrajul depășește limita maximă admisă.",
+      "reliability_reason": "Motorul 2.0 TDI este fiabil, dar complexitatea sistemelor de control al emisiilor poate genera costuri de întreținere ridicate pe termen lung.",
+      "reliability_score": 65,
+      "title": "VW Golf Life 2.0 TDI",
       "year": 2021
     },
-    "fingerprint": "5903e33e55a020dba38694ce778568d9e860ab38660192ca9f17dfa174665373"
-  },
-  "https://www.dasweltauto.ro/vehicle/1025800353": {
-    "evaluation": {
-      "engine": "1.5 eTSI",
-      "matches": true,
-      "mileage": 29615,
-      "price": 17490,
-      "reason": "Mașina corespunde modelului, motorizării pe benzină, cutiei automate, plafonului de preț și limitei de kilometri impuse.",
-      "reliability_reason": "Motorul 1.5 TSI/eTSI din generația 8 este considerat fiabil, dar sistemul mild-hybrid și electronica complexă pot genera probleme ocazionale.",
-      "reliability_score": 75,
-      "title": "VW Golf Life 1.5 eTSI ACT DSG mild hyb",
-      "year": 2020
-    },
-    "fingerprint": "3c731c5a361b39ba8ce2aff7965560ce305da865c706b51e927c3e70e5d78f0c"
+    "fingerprint": "e3bce5146bcb11ca6134296b6df2639ffc50bebd7f1ebe0d44a82e11c0c8f460"
   },
   "https://www.dasweltauto.ro/vehicle/1026700014": {
     "evaluation": {
@@ -1313,13 +1228,13 @@
       "matches": false,
       "mileage": 30443,
       "price": 35090,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită pentru această achiziție.",
-      "reliability_reason": "Sistemul plug-in hybrid combinat cu transmisia DSG este complex, ceea ce poate genera costuri de întreținere și probleme electronice pe termen lung.",
+      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită prin cerințe.",
+      "reliability_reason": "Sistemele hibride plug-in sunt complexe, iar fiabilitatea pe termen lung a bateriei și a managementului electronic poate varia.",
       "reliability_score": 75,
       "title": "Audi A3 Sportback PI 40 TFSI e 150kW",
-      "year": 2025
+      "year": 0
     },
-    "fingerprint": "0c8686d5c097dfb1856aa05282e955fea597f9a9b66d823d36272a01526a5ddf"
+    "fingerprint": "d4b7dae321b5392de8a61a30ee42b41d490b77ca76af11aff3c129c15c995a99"
   },
   "https://www.dasweltauto.ro/vehicle/1026700037": {
     "evaluation": {
@@ -1327,41 +1242,55 @@
       "matches": false,
       "mileage": 18364,
       "price": 29040,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită prin cerințe.",
-      "reliability_reason": "Motorul 1.5 TFSI și transmisia S-Tronic sunt fiabile, dar noile sisteme electronice din generația 8Y pot prezenta erori de software.",
+      "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TFSI și cutia S-Tronic sunt fiabile, dar sistemele electronice complexe din noile generații pot prezenta mici erori de software.",
       "reliability_score": 75,
       "title": "Audi A3 Limuzina Advanced 35 TFSI",
       "year": 2025
     },
-    "fingerprint": "0df7a934777396c5f0439f201e8f9f92d765de7c9e846ab8023e9e49c839e5ff"
+    "fingerprint": "0540f5c72b9fed2a6554183c657bf583bf2e360e02125d137c29bbd6114932e3"
   },
   "https://www.dasweltauto.ro/vehicle/1026700045": {
     "evaluation": {
-      "engine": "35 TFSI",
+      "engine": "1.5 TFSI",
       "matches": false,
       "mileage": 6578,
       "price": 31900,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită prin criterii.",
-      "reliability_reason": "Motorul 1.5 TFSI cuplat cu transmisia DSG este o combinație modernă și fiabilă, deși cutia necesită mentenanță regulată.",
-      "reliability_score": 80,
+      "reason": "Prețul depășește bugetul maxim stabilit de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TFSI și cutia S-Tronic sunt fiabile, dar necesită mentenanță riguroasă pentru a evita problemele uzuale ale sistemului ACT.",
+      "reliability_score": 75,
       "title": "Audi A3 Limuzina 35 TFSI",
       "year": 2026
     },
-    "fingerprint": "96920eecebf41088ed6fca53a475123293ba9c081581cb6c7861993c758ac3de"
+    "fingerprint": "1e76eefe0c4f690d4468c0a84615c2b61d570e786b0e307815f1bea1829c5910"
+  },
+  "https://www.dasweltauto.ro/vehicle/1026700046": {
+    "evaluation": {
+      "engine": "35 TFSI",
+      "matches": false,
+      "mileage": 3762,
+      "price": 31900,
+      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită prin cerințe.",
+      "reliability_reason": "Motorul 1.5 TFSI cuplat cu transmisia S-Tronic este o combinație modernă și eficientă, însă necesită mentenanță riguroasă a cutiei de viteze.",
+      "reliability_score": 75,
+      "title": "Audi A3 Limuzina 35 TFSI",
+      "year": 2026
+    },
+    "fingerprint": "2dfa257041d69495e915c2e395a3de5ba5ed9e1bd0e85ff667e8e9ea6d05acd0"
   },
   "https://www.dasweltauto.ro/vehicle/1026700082": {
     "evaluation": {
       "engine": "1.5 TFSI",
       "matches": false,
-      "mileage": 33852,
+      "mileage": 35000,
       "price": 28700,
-      "reason": "Prețul depășește pragul maxim de 21.000 EUR stabilit.",
-      "reliability_reason": "Motorizarea 1.5 TFSI cu transmisie automată este fiabilă, însă sistemul mild-hybrid poate prezenta uneori mici erori electronice.",
+      "reason": "Prețul depășește pragul maxim de 21.000 EUR stabilit în criterii.",
+      "reliability_reason": "Motorizarea 1.5 TFSI cuplată cu transmisia automată S-Tronic este fiabilă, dar pot exista probleme ocazionale la actuatoarele turbo sau la mecatronică.",
       "reliability_score": 75,
       "title": "Audi A3 Limuzina 35 TFSI",
       "year": 2025
     },
-    "fingerprint": "94b86216073583e7fd7047a3e16129f074606cd176f0f4807a3fa4d533a017d0"
+    "fingerprint": "31cf08aec5295ff813a2eb1b6ad4c5b5dfbb6810e49a5fcbd50cbf2330f4e1dc"
   },
   "https://www.dasweltauto.ro/vehicle/1026700113": {
     "evaluation": {
@@ -1369,13 +1298,13 @@
       "matches": false,
       "mileage": 32764,
       "price": 29699,
-      "reason": "Prețul depășește pragul maxim de 21.000 EUR stabilit.",
-      "reliability_reason": "Motorul 1.5 TFSI și transmisia S-Tronic sunt fiabile, dar necesită mentenanță riguroasă pentru a evita problemele specifice sistemului ACT sau mecatronicului.",
+      "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TFSI și transmisia S-Tronic sunt fiabile, dar pot prezenta probleme ocazionale la mecatronică sau consum de ulei la rulaje mari.",
       "reliability_score": 75,
       "title": "Audi A3 Limuzina 35 TFSI",
-      "year": 0
+      "year": 2026
     },
-    "fingerprint": "e06d6de9eedf23b42daad427a0370460b40f14f30b34d63da31f000fb6afee44"
+    "fingerprint": "b7e511b39bb7241b3c75387db9336a96eeb9e496c05225fb95353082822383f0"
   },
   "https://www.dasweltauto.ro/vehicle/1026700126": {
     "evaluation": {
@@ -1383,97 +1312,98 @@
       "matches": false,
       "mileage": 20666,
       "price": 30700,
-      "reason": "Prețul depășește pragul maxim admis de 21.000 EUR.",
-      "reliability_reason": "Motorul 1.5 TFSI și transmisia S-Tronic sunt fiabile, dar sistemul mild-hybrid și electronica complexă pot necesita mentenanță atentă.",
+      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită prin cerințe.",
+      "reliability_reason": "Motorul 1.5 TFSI și transmisia S-Tronic sunt fiabile, dar pot prezenta probleme ocazionale la mecatronică sau la sistemul de management al cilindrilor.",
+      "reliability_score": 75,
+      "title": "Audi A3 Limuzina 35 TFSI",
+      "year": 2023
+    },
+    "fingerprint": "144024a3e9429662c49f6c7e94f19f59d95569f157b06644c34956e1e19f6ede"
+  },
+  "https://www.dasweltauto.ro/vehicle/1026700131": {
+    "detail_fingerprint": "8e8762df3975ca1f1c5ce4a0bd82046fefd3b47ac20d4b2b71599756e8c34a90",
+    "evaluation": {
+      "engine": "1.5 TSI",
+      "matches": false,
+      "mileage": 22259,
+      "price": 29990,
+      "reason": "Prețul depășește limita maximă de 21.000 EUR impusă prin cerințe.",
+      "reliability_reason": "Motorul 1.5 TSI și transmisia DSG sunt fiabile, dar necesită mentenanță riguroasă pentru a evita problemele uzuale ale sistemelor electronice și ale cutiei automate.",
       "reliability_score": 75,
       "title": "Audi A3 Limuzina 35 TFSI",
       "year": 2026
     },
-    "fingerprint": "989e4ab3b1c3784de3a4ef9f94f305c410b0ac368b1520b97ed9bdf5b38d86a8"
+    "fingerprint": "52b8dc8b3ce41dfb5f26b7dc8beb77f3a40332dd7c4b6b476ccb4c7e70b8d618"
   },
-  "https://www.dasweltauto.ro/vehicle/1026700131": {
+  "https://www.dasweltauto.ro/vehicle/1026700140": {
     "evaluation": {
       "engine": "1.5 TFSI",
       "matches": false,
-      "mileage": 22259,
-      "price": 29990,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită în cerințe.",
-      "reliability_reason": "Motorul 1.5 TFSI și transmisia S-Tronic sunt fiabile, deși cutia poate necesita mentenanță riguroasă la rulaje ridicate.",
+      "mileage": 36740,
+      "price": 24990,
+      "reason": "Prețul depășește limita maximă de 21.000 EUR stabilită prin cerințe.",
+      "reliability_reason": "Motorizarea 1.5 TSI/TFSI combinată cu transmisia DSG este o variantă fiabilă, deși cutia necesită schimburi regulate de ulei pentru a evita problemele mecatronice.",
       "reliability_score": 75,
-      "title": "Audi A3 Limuzina 35 TFSI",
+      "title": "Audi A3 Sportback 35 TFSI",
       "year": 0
     },
-    "fingerprint": "4b474b4eaded93d43e270e32ebd09329af41b3e3a130da25c66ce86fe77299dc"
+    "fingerprint": "bbe7b516b3ac278f92b27026af4cb51f18dbca4d3bcc3a92d3d062e98d74a3c0"
   },
   "https://www.dasweltauto.ro/vehicle/1027200074": {
     "evaluation": {
       "engine": "1.5 eTSI",
       "matches": false,
-      "mileage": 0,
-      "price": 28500,
-      "reason": "Prețul depășește limita de 21.000 EUR și kilometrajul nu este specificat.",
-      "reliability_reason": "Motorul 1.5 TSI este fiabil, însă sistemul mild-hybrid și cutia DSG pot necesita întreținere riguroasă pe termen lung.",
+      "mileage": 5544,
+      "price": 27940,
+      "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
+      "reliability_reason": "Motorizarea 1.5 TSI și transmisia DSG sunt fiabile, însă tehnologia mild-hybrid eTSI este relativ nouă și poate implica costuri de mentenanță ridicate.",
       "reliability_score": 75,
       "title": "VW T-Roc Life 1.5 eTSI DSG",
       "year": 2026
     },
-    "fingerprint": "48d434108da569bc11e776d58519f30192ec2186478d53e487bade8d9c358d38"
+    "fingerprint": "4485ff1ff3ffae193484c3df1226dc57650dc52623327e4fc205bdc8e77e49d8"
   },
   "https://www.dasweltauto.ro/vehicle/1027200126": {
     "evaluation": {
       "engine": "1.5 TSI PHEV",
       "matches": false,
       "mileage": 21775,
-      "price": 28900,
-      "reason": "Prețul depășește limita stabilită de 21.000 EUR.",
-      "reliability_reason": "Sistemul hibrid plug-in adaugă complexitate tehnică suplimentară față de motorizarea standard 1.5 TSI, ceea ce poate influența fiabilitatea pe termen lung.",
+      "price": 28820,
+      "reason": "Prețul depășește limita maximă de 21.000 EUR.",
+      "reliability_reason": "Tehnologia plug-in hybrid adaugă complexitate sistemului de propulsie, deși motorul 1.5 TSI și cutia DSG sunt în general fiabile.",
       "reliability_score": 75,
       "title": "VW Golf Life 1.5 TSI DSG PHEV",
       "year": 2025
     },
-    "fingerprint": "8d28d46c4ced8a02b66f71c62a3340601c7cc1a84e4e9bca1e15b1d2ddec0c79"
+    "fingerprint": "b89d8757fcd061b1f98a815a990a4314778d01017f321347651e70b5a664d760"
   },
   "https://www.dasweltauto.ro/vehicle/1027200128": {
     "evaluation": {
       "engine": "1.5 eTSI",
       "matches": false,
       "mileage": 14072,
-      "price": 24250,
-      "reason": "Prețul de 24.250 EUR depășește limita maximă admisă de 21.000 EUR.",
-      "reliability_reason": "Motorizarea 1.5 eTSI și transmisia DSG sunt fiabile, însă sistemul mild-hybrid adaugă un grad de complexitate electronică suplimentară.",
+      "price": 24240,
+      "reason": "Prețul solicitat depășește limita maximă stabilită de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 eTSI cu transmisie DSG este modern și eficient, dar sistemul mild-hybrid poate prezenta probleme electronice minore.",
       "reliability_score": 75,
       "title": "VW Golf Prime 1.5 eTSI DSG ACT mild hyb",
       "year": 2026
     },
-    "fingerprint": "f8a770be9b0d88fc55800699843d097a9577466a22d1b93ec14484a76793fc71"
-  },
-  "https://www.dasweltauto.ro/vehicle/1027200134": {
-    "evaluation": {
-      "engine": "1.5 eTSI",
-      "matches": false,
-      "mileage": 17643,
-      "price": 26450,
-      "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
-      "reliability_reason": "Motorizarea 1.5 TSI/eTSI cu transmisie DSG este fiabilă, dar sistemul mild-hybrid adaugă complexitate electronică suplimentară.",
-      "reliability_score": 75,
-      "title": "VW T-Roc Life 1.5 eTSI DSG",
-      "year": 2026
-    },
-    "fingerprint": "c4c5eed142c6840e963ba36a17abd203518270461a27abbc84d6865fdf7cd6f0"
+    "fingerprint": "f41453cbbdb7aca063a25563c85031526ac0ab44729759ddda35bd2e0bdf7029"
   },
   "https://www.dasweltauto.ro/vehicle/1027200177": {
     "evaluation": {
       "engine": "1.5 eTSI",
       "matches": false,
-      "mileage": 17295,
-      "price": 26450,
-      "reason": "Prețul depășește limita maximă stabilită de 21.000 EUR.",
-      "reliability_reason": "Motorul 1.5 TSI/eTSI cu transmisie DSG este o combinație modernă și fiabilă, deși sistemul mild-hybrid adaugă o complexitate electronică suplimentară.",
+      "mileage": 17296,
+      "price": 26440,
+      "reason": "Prețul depășește limita maximă admisă de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TSI și cutia DSG sunt în general fiabile, dar tehnologia mild-hybrid eTSI este relativ nouă și poate avea complexitate suplimentară.",
       "reliability_score": 75,
       "title": "VW T-Roc Life 1.5 eTSI DSG",
       "year": 2026
     },
-    "fingerprint": "44f414cf5d9be14a016144fc3039945f86151353a2ca852358fda95728a31047"
+    "fingerprint": "71beb8b4d93c061d18261d976df621886fae214de61eabb1182ce850f554555b"
   },
   "https://www.dasweltauto.ro/vehicle/1027500159": {
     "evaluation": {
@@ -1489,159 +1419,202 @@
     },
     "fingerprint": "ee1e1f7439354a27d9da4ed3705e885d5f7512f8e91b0fd46a01e172c68f5807"
   },
-  "https://www.dasweltauto.ro/vehicle/9100203750": {
-    "evaluation": {
-      "engine": "1.5 eTSI",
-      "matches": false,
-      "mileage": 0,
-      "price": 28500,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR, iar kilometrajul nu este specificat.",
-      "reliability_reason": "Motorul 1.5 TSI/eTSI împreună cu transmisia DSG este o combinație solidă, dar cutiile DSG necesită mentenanță riguroasă pentru a evita problemele de fiabilitate pe termen lung.",
-      "reliability_score": 75,
-      "title": "VW T-Roc Life 1.5 eTSI DSG",
-      "year": 0
-    },
-    "fingerprint": "c29c7478f1a0269711e654daa5a02ec04ec4122873e6aefdd212b2796be72bcc"
-  },
-  "https://www.dasweltauto.ro/vehicle/9100203780": {
-    "evaluation": {
-      "engine": "1.5 eTSI",
-      "matches": false,
-      "mileage": 0,
-      "price": 30950,
-      "reason": "Prețul depășește limita de 21.000 EUR, iar kilometrajul nu este specificat în anunț.",
-      "reliability_reason": "Motorul 1.5 TSI/eTSI cu transmisia DSG este o combinație modernă și eficientă, însă sistemul mild-hybrid și cutia automată pot ridica probleme de complexitate pe termen lung.",
-      "reliability_score": 75,
-      "title": "VW T-Roc Style 1.5 eTSI DSG",
-      "year": 2026
-    },
-    "fingerprint": "b3e3f217e6715e39f1a0753a9debdef1e6aae0c9418408d7449c61ced82c9fd3"
-  },
-  "https://www.dasweltauto.ro/vehicle/9100203785": {
-    "evaluation": {
-      "engine": "1.5 eTSI",
-      "matches": false,
-      "mileage": 5518,
-      "price": 23950,
-      "reason": "Prețul de 23.950 EUR depășește limita maximă stabilită de 21.000 EUR.",
-      "reliability_reason": "Motorul 1.5 eTSI și cutia DSG sunt moderne și eficiente, însă tehnologia mild-hybrid adaugă complexitate electronică suplimentară.",
-      "reliability_score": 75,
-      "title": "VW Golf Prime 1.5 eTSI DSG ACT mild hyb",
-      "year": 2026
-    },
-    "fingerprint": "6500348f95a12a919392a43cf61135fe363ee037ccd098c35aedb7ec50674afa"
-  },
-  "https://www.dasweltauto.ro/vehicle/9100203814": {
-    "evaluation": {
-      "engine": "Hibrid plug-in",
-      "matches": false,
-      "mileage": 7610,
-      "price": 32990,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR, iar motorizarea hibridă nu se încadrează în criteriile pentru motoare exclusiv pe benzină solicitate.",
-      "reliability_reason": "Sistemele hibride plug-in sunt complexe și necesită mentenanță specifică, având un potențial de probleme electronice mai ridicat comparativ cu motoarele TSI pure.",
-      "reliability_score": 70,
-      "title": "VW Golf GTE",
-      "year": 2026
-    },
-    "fingerprint": "59874a7a6f4710a225395ccb58cbb9683afa81c5fb92832c7d0906f9152c4841"
-  },
-  "https://www.dasweltauto.ro/vehicle/9100203819": {
+  "https://www.dasweltauto.ro/vehicle/9100228159": {
     "evaluation": {
       "engine": "Hibrid",
       "matches": false,
-      "mileage": 0,
-      "price": 33400,
-      "reason": "Anunțul depășește bugetul stabilit, motorizarea hibridă nu se încadrează în criteriile de benzină pură, iar kilometrajul este necunoscut.",
-      "reliability_reason": "Sistemele hibride plug-in sunt complexe, iar cutiile DSG montate pe acestea pot necesita mentenanță riguroasă pentru fiabilitate pe termen lung.",
-      "reliability_score": 70,
+      "mileage": 9295,
+      "price": 32065,
+      "reason": "Prețul depășește limita maximă de 21.000 EUR, iar modelul GTE folosește un sistem hibrid care nu a fost acceptat în criteriile motorizărilor pe benzină.",
+      "reliability_reason": "Sistemul hibrid plug-in este complex, ceea ce poate crește riscul de probleme electronice comparativ cu versiunile exclusiv pe benzină.",
+      "reliability_score": 75,
       "title": "VW Golf GTE",
-      "year": 0
+      "year": 2026
     },
-    "fingerprint": "3221e6ca30ce8da4ca8c6b76f6fe4c49f4e7082796271c0f9367f8f552675eca"
+    "fingerprint": "53bb9b0bacae73abed77d23fc1f181d772116bdcf3e1ac4cc2e2170b5077a43e"
   },
-  "https://www.dasweltauto.ro/vehicle/9100203830": {
+  "https://www.dasweltauto.ro/vehicle/9100228279": {
     "evaluation": {
       "engine": "1.4 TSI Hybrid",
       "matches": false,
-      "mileage": 0,
-      "price": 32850,
-      "reason": "Prețul depășește limita de 21.000 EUR, kilometrajul nu este precizat și motorizarea hibridă GTE nu a fost inclusă în criteriile de selecție.",
-      "reliability_reason": "Sistemele hibride de la VW sunt complexe, iar fiabilitatea pe termen lung a bateriei și a cutiei DSG necesită o mentenanță riguroasă.",
+      "mileage": 7610,
+      "price": 31991,
+      "reason": "Prețul depășește limita maximă de 21.000 EUR, iar modelul GTE este hibrid, nu motorizarea strict pe benzină solicitată.",
+      "reliability_reason": "Sistemele hibride plug-in sunt complexe și necesită mentenanță suplimentară față de un motor TSI convențional.",
       "reliability_score": 75,
       "title": "VW Golf GTE",
-      "year": 2026
-    },
-    "fingerprint": "78ac39d8b41c6a5ef67f41614e90838b7c93c9d87f6c0c9f59d119650aa0a46d"
-  },
-  "https://www.dasweltauto.ro/vehicle/9100203845": {
-    "evaluation": {
-      "engine": "2.0 TSI",
-      "matches": false,
-      "mileage": 0,
-      "price": 49990,
-      "reason": "Modelul Golf R cu motor 2.0 TSI nu face parte din selecția acceptată, iar prețul depășește limita de 21.000 EUR.",
-      "reliability_reason": "Motorul 2.0 TSI din seria EA888 este fiabil, dar varianta R implică un regim de utilizare sportiv care poate accelera uzura componentelor.",
-      "reliability_score": 70,
-      "title": "VW Golf R 2.0 TSI DSG7",
-      "year": 2026
-    },
-    "fingerprint": "b00a52ca499664cbf02280339d0754e5f07fd2ef6db0227cb469d85edc0f677f"
-  },
-  "https://www.dasweltauto.ro/vehicle/9100203846": {
-    "detail_fingerprint": "4b035c7c26a29c1849e988e3a3362eff17069d3ba5076e19439e517116cb7474",
-    "evaluation": {
-      "engine": "1.5 TSI",
-      "matches": false,
-      "mileage": 0,
-      "price": 21750,
-      "reason": "Anunțul nu precizează clar kilometrajul și specifică faptul că transmisia este manuală, încălcând criteriul de cutie automată.",
-      "reliability_reason": "Motorul 1.5 TSI este general fiabil, dar reputația este ușor moderată din cauza problemelor ocazionale cu sistemul ACT și al managementului electronic al motorului.",
-      "reliability_score": 75,
-      "title": "VW Golf Prime 1.5 TSI ACT",
       "year": 0
     },
-    "fingerprint": "f24aab51183f14cf3ebc70a9c48ddae37a3aee8d6a5bc63a1d14988a5975bdb8"
+    "fingerprint": "3595acb56905db0a9866c7a39c38a291419bde8e589d77f4eec9024380a61a5f"
   },
-  "https://www.dasweltauto.ro/vehicle/9100203854": {
-    "evaluation": {
-      "engine": "2.0 TSI",
-      "matches": false,
-      "mileage": 0,
-      "price": 42750,
-      "reason": "Prețul depășește limita de 21.000 EUR, kilometrajul este necunoscut și motorizarea GTI nu a fost specificată ca fiind acceptată.",
-      "reliability_reason": "Motorul 2.0 TSI din generațiile recente este fiabil, însă cutia DSG necesită mentenanță riguroasă pentru a evita uzura prematură.",
-      "reliability_score": 75,
-      "title": "VW Golf GTI Clubsport",
-      "year": 2026
-    },
-    "fingerprint": "3c9d80fb7c2b508e96a0ad3a32dd088a91cfdc08d48c845d081eb9bf784ba5ad"
-  },
-  "https://www.dasweltauto.ro/vehicle/9100203856": {
+  "https://www.dasweltauto.ro/vehicle/9100228321": {
     "evaluation": {
       "engine": "1.5 eTSI",
       "matches": false,
       "mileage": 0,
       "price": 34500,
-      "reason": "Prețul depășește limita maximă de 21.000 EUR iar kilometrajul nu este specificat.",
-      "reliability_reason": "Motorul 1.5 eTSI cu transmisie DSG este în general fiabil, dar tehnologia mild-hybrid poate adăuga o complexitate suplimentară.",
-      "reliability_score": 80,
+      "reason": "Prețul depășește bugetul de 21.000 EUR și kilometrajul nu este specificat, fiind necesar pentru verificare.",
+      "reliability_reason": "Motorul 1.5 TSI/eTSI cu transmisie DSG este o combinație modernă și relativ fiabilă, deși cutia necesită mentenanță riguroasă.",
+      "reliability_score": 75,
       "title": "VW T-Roc R-Line 1.5 eTSI DSG",
+      "year": 0
+    },
+    "fingerprint": "1cafe21f0575a87a139ebf8d3bb8c863726c22b24edf8b7fa2432ab3008677c7"
+  },
+  "https://www.dasweltauto.ro/vehicle/9100228520": {
+    "evaluation": {
+      "engine": "2.0 TSI",
+      "matches": false,
+      "mileage": 0,
+      "price": 48739,
+      "reason": "Modelul Golf R cu motorizare 2.0 TSI nu corespunde criteriilor de motorizare acceptate (1.4/1.5 TSI), iar prețul depășește bugetul maxim stabilit.",
+      "reliability_reason": "Motorul 2.0 TSI și transmisia DSG sunt fiabile, dar varianta R implică costuri de întreținere ridicate și un regim de utilizare adesea mai sportiv.",
+      "reliability_score": 75,
+      "title": "VW Golf R 2.0 TSI DSG7",
       "year": 2026
     },
-    "fingerprint": "8cbd41bc46bc6be1d15211dc8cbf391409d45eacfd4575b1ced3c7e9129e0abd"
+    "fingerprint": "b82fa33ed1efc865355f75e05f22fa961265cae2193174580704327b35cebc4f"
   },
-  "https://www.dasweltauto.ro/vehicle/9100203913": {
+  "https://www.dasweltauto.ro/vehicle/9100228521": {
+    "detail_fingerprint": "dff3c9b59325d6baff278eb46a04da9cf99ed5cb793bda3ae8587b993e2f1911",
+    "evaluation": {
+      "engine": "1.5 TSI",
+      "matches": false,
+      "mileage": 3493,
+      "price": 20715,
+      "reason": "Anunțul nu specifică tipul transmisiei (cutia automată), fiind marcat cu „–” la secțiunea tip transmisie.",
+      "reliability_reason": "Motorul 1.5 TSI este general fiabil, însă fiabilitatea pe termen lung a noilor iterații eTSI/TSI și a sistemelor electronice pe generația 8 poate varia.",
+      "reliability_score": 75,
+      "title": "VW Golf Prime 1.5 TSI ACT",
+      "year": 2026
+    },
+    "fingerprint": "c63fa9ec1649e4ebe027513e6b4e04dee4cb7c1c767ff5e1806d9c063c18f5a6"
+  },
+  "https://www.dasweltauto.ro/vehicle/9100228526": {
+    "evaluation": {
+      "engine": "2.0 TSI",
+      "matches": false,
+      "mileage": 0,
+      "price": 42750,
+      "reason": "Prețul depășește limita de 21.000 EUR, kilometrajul este necunoscut și motorizarea 2.0 TSI nu a fost inclusă în criteriile de selecție.",
+      "reliability_reason": "Motorul 2.0 TSI din seria EA888 este robust, însă transmisia DSG necesită mentenanță riguroasă pentru a evita problemele de fiabilitate pe termen lung.",
+      "reliability_score": 75,
+      "title": "VW Golf GTI Clubsport",
+      "year": 2026
+    },
+    "fingerprint": "d31edc23dfa8ce19eaa92924028c49e0cacf90bf218b7cff8afd738ce0ae80fd"
+  },
+  "https://www.dasweltauto.ro/vehicle/9100228546": {
     "evaluation": {
       "engine": "2.0 TSI",
       "matches": false,
       "mileage": 0,
       "price": 38990,
-      "reason": "Prețul depășește limita de 21.000 EUR și modelul GTI nu face parte din selecția de motoare acceptată.",
-      "reliability_reason": "Motorul 2.0 TSI și transmisia DSG sunt recunoscute pentru performanță, însă necesită întreținere riguroasă pentru a evita problemele uzuale.",
-      "reliability_score": 75,
+      "reason": "Prețul depășește limita de 21.000 EUR, modelul GTI nu face parte din selecție, iar kilometrajul nu este specificat.",
+      "reliability_reason": "Motorul 2.0 TSI este fiabil, dar varianta GTI implică un stil de condus mai sportiv care poate uza componentele mai rapid.",
+      "reliability_score": 70,
       "title": "VW Golf GTI",
       "year": 2026
     },
-    "fingerprint": "cc75d94c713a404e494f3e5df487e22576bf75041299aa623b53a3ab361ae503"
+    "fingerprint": "03e5d6306570adf9a506f8197782af01a39637b93843f82d8e588f438e6b1524"
+  },
+  "https://www.dasweltauto.ro/vehicle/9100228548": {
+    "evaluation": {
+      "engine": "Hibrid plug-in",
+      "matches": false,
+      "mileage": 0,
+      "price": 31680,
+      "reason": "Prețul depășește limita de 21.000 EUR, kilometrajul nu este specificat, iar motorizarea hibridă nu se încadrează în criteriile de motorizare pe benzină solicitate.",
+      "reliability_reason": "Sistemele hibride plug-in de la VW sunt complexe și implică mentenanță suplimentară față de un sistem de propulsie convențional pe benzină.",
+      "reliability_score": 70,
+      "title": "VW Golf GTE",
+      "year": 2026
+    },
+    "fingerprint": "1a3e558eef8691a88b89d7e5d0b8992ac3c4b953a4960ee3901f7733fc7ba6ae"
+  },
+  "https://www.dasweltauto.ro/vehicle/9100228584": {
+    "detail_fingerprint": "788825eae7369a0678ea0461dba257bacc330674102ec45749b8f7e252701715",
+    "evaluation": {
+      "engine": "1.5 TSI",
+      "matches": false,
+      "mileage": 0,
+      "price": 30990,
+      "reason": "Prețul depășește limita maximă de 21.000 EUR, iar kilometrajul nu este specificat.",
+      "reliability_reason": "Motorul 1.5 TSI și transmisia DSG sunt în general fiabile, dar sistemele hibride pot prezenta complexitate suplimentară la mentenanță.",
+      "reliability_score": 75,
+      "title": "VW Golf R-Line 1.5 Hybrid",
+      "year": 2026
+    },
+    "fingerprint": "7e37c69ae68425bd3b28ea165b06322bc7cfc20e9aece0a61f84cc7f6d4cc216"
+  },
+  "https://www.dasweltauto.ro/vehicle/9100228606": {
+    "evaluation": {
+      "engine": "1.5 eTSI",
+      "matches": false,
+      "mileage": 0,
+      "price": 30950,
+      "reason": "Prețul depășește limita de 21.000 EUR și kilometrajul nu este precizat în anunț.",
+      "reliability_reason": "Motorizarea 1.5 TSI este fiabilă, dar sistemul mild-hybrid și cutia DSG pot prezenta costuri de întreținere sau probleme electronice specifice sistemelor noi.",
+      "reliability_score": 75,
+      "title": "VW T-Roc Style 1.5 eTSI DSG",
+      "year": 2026
+    },
+    "fingerprint": "1c061fae6739ccfaf5973d19f4883815115ba64b443ac02115d96f679af20cec"
+  },
+  "https://www.dasweltauto.ro/vehicle/9100228684": {
+    "evaluation": {
+      "engine": "1.5 eTSI",
+      "matches": false,
+      "mileage": 5544,
+      "price": 31979,
+      "reason": "Prețul depășește pragul maxim de 21.000 EUR stabilit în criterii.",
+      "reliability_reason": "Combinația motorului 1.5 TSI cu transmisia DSG este matură, însă sistemul mild-hybrid eTSI adaugă complexitate electronică suplimentară.",
+      "reliability_score": 75,
+      "title": "VW T-Roc R-Line 1.5 eTSI DSG",
+      "year": 0
+    },
+    "fingerprint": "3a6b235d2aef76d0ecd150f4c3bc7ab5a392f9abf9c10539f0510d70a381011a"
+  },
+  "https://www.dasweltauto.ro/vehicle/9100228767": {
+    "evaluation": {
+      "engine": "1.5 Hybrid",
+      "matches": false,
+      "mileage": 0,
+      "price": 30997,
+      "reason": "Prețul depășește limita de 21.000 EUR și kilometrajul nu este specificat în anunț.",
+      "reliability_reason": "Motorizarea 1.5 TSI combinată cu transmisia DSG este fiabilă, dar sistemul mild-hybrid poate prezenta erori electronice minore.",
+      "reliability_score": 75,
+      "title": "VW Golf Sport 1.5 Hybrid",
+      "year": 2026
+    },
+    "fingerprint": "05d8965896f6155fbaef2317f74a450e00cf6a41a9f937134226c4e79d0656de"
+  },
+  "https://www.dasweltauto.ro/vehicle/9100228799": {
+    "evaluation": {
+      "engine": "1.5 eTSI",
+      "matches": false,
+      "mileage": 8705,
+      "price": 27964,
+      "reason": "Prețul depășește pragul maxim setat de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 TSI și transmisia DSG sunt fiabile, dar sistemul mild-hybrid eTSI adaugă o complexitate electronică suplimentară.",
+      "reliability_score": 75,
+      "title": "VW T-Roc Life 1.5 eTSI DSG",
+      "year": 0
+    },
+    "fingerprint": "c469b9e9df30d884cc75342fd5a3ea61de5791f51b393315dbe306c608416d38"
+  },
+  "https://www.dasweltauto.ro/vehicle/9100228839": {
+    "evaluation": {
+      "engine": "1.5 eTSI",
+      "matches": false,
+      "mileage": 5518,
+      "price": 22787,
+      "reason": "Prețul depășește limita maximă stabilită de 21.000 EUR.",
+      "reliability_reason": "Motorul 1.5 eTSI cuplat cu cutia DSG este o combinație modernă și eficientă, dar complexitatea sistemului mild-hybrid și a cutiei DSG pot genera costuri de întreținere pe termen lung.",
+      "reliability_score": 75,
+      "title": "VW Golf Prime 1.5 eTSI DSG ACT mild hyb",
+      "year": 2026
+    },
+    "fingerprint": "c97f1820d54095d4f4223de1c6dded6be0d0caab4e978d2a7b32467fde55d79c"
   }
 }
